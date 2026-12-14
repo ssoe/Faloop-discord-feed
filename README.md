@@ -1,7 +1,9 @@
 # Faloop-discord-feed
 
 Standalone Discord webhook feed for **S-Rank spawns and deaths** from [faloop.app](https://faloop.app/).
+Made to work with HoneyHunts.
 
+Join the Honeyhunts community [discord here](https://discord.gg/6sBwsQ3kyN)
 ## Features
 - **Full S-Rank Spawn & Death lifecycle** over Faloop's current Socket.IO v4 `/legacy` stream (`/messaging/socket.io/` via Engine.IO v4 HTTP long-polling):
   - **Spawns (`spawn`):** Posts a Discord embed with world, mob name, zone, `(x, y)` coordinates, `/ctp` command, Sonar map image, and optional DC + expansion role pings (including Dawntrail).
