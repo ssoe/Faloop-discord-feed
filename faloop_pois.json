@@ -1,0 +1,6412 @@
+{
+  "1": {
+    "zone": "middle_la_noscea",
+    "x": "18.1",
+    "y": "7.1"
+  },
+  "2": {
+    "zone": "middle_la_noscea",
+    "x": "14.0",
+    "y": "9.5"
+  },
+  "3": {
+    "zone": "middle_la_noscea",
+    "x": "26.1",
+    "y": "16.4"
+  },
+  "4": {
+    "zone": "middle_la_noscea",
+    "x": "20.7",
+    "y": "24.9"
+  },
+  "5": {
+    "zone": "middle_la_noscea",
+    "x": "25.9",
+    "y": "27.2"
+  },
+  "6": {
+    "zone": "middle_la_noscea",
+    "x": "16.6",
+    "y": "7.9"
+  },
+  "7": {
+    "zone": "middle_la_noscea",
+    "x": "18.6",
+    "y": "9.4"
+  },
+  "8": {
+    "zone": "middle_la_noscea",
+    "x": "16.0",
+    "y": "10.8"
+  },
+  "9": {
+    "zone": "middle_la_noscea",
+    "x": "17.1",
+    "y": "11.5"
+  },
+  "10": {
+    "zone": "middle_la_noscea",
+    "x": "13.9",
+    "y": "11.6"
+  },
+  "11": {
+    "zone": "middle_la_noscea",
+    "x": "18.3",
+    "y": "13.3"
+  },
+  "12": {
+    "zone": "middle_la_noscea",
+    "x": "13.9",
+    "y": "13.6"
+  },
+  "13": {
+    "zone": "middle_la_noscea",
+    "x": "20.4",
+    "y": "13.7"
+  },
+  "14": {
+    "zone": "middle_la_noscea",
+    "x": "16.3",
+    "y": "14.0"
+  },
+  "15": {
+    "zone": "middle_la_noscea",
+    "x": "15.2",
+    "y": "15.3"
+  },
+  "16": {
+    "zone": "middle_la_noscea",
+    "x": "20.7",
+    "y": "15.6"
+  },
+  "17": {
+    "zone": "middle_la_noscea",
+    "x": "18.7",
+    "y": "16.3"
+  },
+  "18": {
+    "zone": "middle_la_noscea",
+    "x": "23.3",
+    "y": "17.0"
+  },
+  "19": {
+    "zone": "middle_la_noscea",
+    "x": "17.1",
+    "y": "17.1"
+  },
+  "20": {
+    "zone": "middle_la_noscea",
+    "x": "18.4",
+    "y": "18.3"
+  },
+  "21": {
+    "zone": "middle_la_noscea",
+    "x": "21.0",
+    "y": "18.3"
+  },
+  "22": {
+    "zone": "middle_la_noscea",
+    "x": "23.9",
+    "y": "19.7"
+  },
+  "23": {
+    "zone": "middle_la_noscea",
+    "x": "19.2",
+    "y": "20.3"
+  },
+  "24": {
+    "zone": "middle_la_noscea",
+    "x": "24.4",
+    "y": "20.9"
+  },
+  "25": {
+    "zone": "middle_la_noscea",
+    "x": "20.2",
+    "y": "21.3"
+  },
+  "26": {
+    "zone": "middle_la_noscea",
+    "x": "19.9",
+    "y": "22.4"
+  },
+  "27": {
+    "zone": "middle_la_noscea",
+    "x": "22.9",
+    "y": "22.5"
+  },
+  "28": {
+    "zone": "middle_la_noscea",
+    "x": "25.1",
+    "y": "23.4"
+  },
+  "29": {
+    "zone": "middle_la_noscea",
+    "x": "23.2",
+    "y": "24.2"
+  },
+  "30": {
+    "zone": "lower_la_noscea",
+    "x": "32.9",
+    "y": "10.9"
+  },
+  "31": {
+    "zone": "lower_la_noscea",
+    "x": "35.4",
+    "y": "13.6"
+  },
+  "32": {
+    "zone": "lower_la_noscea",
+    "x": "25.8",
+    "y": "14.5"
+  },
+  "33": {
+    "zone": "lower_la_noscea",
+    "x": "33.5",
+    "y": "19.6"
+  },
+  "34": {
+    "zone": "lower_la_noscea",
+    "x": "20.4",
+    "y": "23.8"
+  },
+  "35": {
+    "zone": "lower_la_noscea",
+    "x": "24.6",
+    "y": "35.0"
+  },
+  "36": {
+    "zone": "lower_la_noscea",
+    "x": "27.4",
+    "y": "36.0"
+  },
+  "37": {
+    "zone": "lower_la_noscea",
+    "x": "20.3",
+    "y": "38.5"
+  },
+  "38": {
+    "zone": "lower_la_noscea",
+    "x": "30.0",
+    "y": "14.3"
+  },
+  "39": {
+    "zone": "lower_la_noscea",
+    "x": "33.0",
+    "y": "16.1"
+  },
+  "40": {
+    "zone": "lower_la_noscea",
+    "x": "31.5",
+    "y": "16.5"
+  },
+  "41": {
+    "zone": "lower_la_noscea",
+    "x": "29.0",
+    "y": "17.0"
+  },
+  "42": {
+    "zone": "lower_la_noscea",
+    "x": "33.5",
+    "y": "17.5"
+  },
+  "43": {
+    "zone": "lower_la_noscea",
+    "x": "28.5",
+    "y": "18.2"
+  },
+  "44": {
+    "zone": "lower_la_noscea",
+    "x": "28.6",
+    "y": "20.5"
+  },
+  "45": {
+    "zone": "lower_la_noscea",
+    "x": "25.1",
+    "y": "22.4"
+  },
+  "46": {
+    "zone": "lower_la_noscea",
+    "x": "25.9",
+    "y": "24.8"
+  },
+  "47": {
+    "zone": "lower_la_noscea",
+    "x": "26.4",
+    "y": "26.3"
+  },
+  "48": {
+    "zone": "lower_la_noscea",
+    "x": "24.3",
+    "y": "26.5"
+  },
+  "49": {
+    "zone": "lower_la_noscea",
+    "x": "20.2",
+    "y": "32.0"
+  },
+  "50": {
+    "zone": "lower_la_noscea",
+    "x": "20.1",
+    "y": "34.3"
+  },
+  "51": {
+    "zone": "lower_la_noscea",
+    "x": "22.7",
+    "y": "34.5"
+  },
+  "52": {
+    "zone": "lower_la_noscea",
+    "x": "16.9",
+    "y": "35.4"
+  },
+  "53": {
+    "zone": "lower_la_noscea",
+    "x": "19.2",
+    "y": "35.4"
+  },
+  "54": {
+    "zone": "lower_la_noscea",
+    "x": "20.6",
+    "y": "35.6"
+  },
+  "55": {
+    "zone": "lower_la_noscea",
+    "x": "23.1",
+    "y": "36.0"
+  },
+  "56": {
+    "zone": "lower_la_noscea",
+    "x": "20.0",
+    "y": "37.5"
+  },
+  "57": {
+    "zone": "lower_la_noscea",
+    "x": "22.9",
+    "y": "38.2"
+  },
+  "58": {
+    "zone": "eastern_la_noscea",
+    "x": "23.0",
+    "y": "18.9"
+  },
+  "59": {
+    "zone": "eastern_la_noscea",
+    "x": "21.1",
+    "y": "21.6"
+  },
+  "60": {
+    "zone": "eastern_la_noscea",
+    "x": "18.9",
+    "y": "22.4"
+  },
+  "61": {
+    "zone": "eastern_la_noscea",
+    "x": "33.9",
+    "y": "29.1"
+  },
+  "62": {
+    "zone": "eastern_la_noscea",
+    "x": "31.3",
+    "y": "30.9"
+  },
+  "63": {
+    "zone": "eastern_la_noscea",
+    "x": "18.8",
+    "y": "36.5"
+  },
+  "64": {
+    "zone": "eastern_la_noscea",
+    "x": "26.4",
+    "y": "38.3"
+  },
+  "65": {
+    "zone": "eastern_la_noscea",
+    "x": "30.4",
+    "y": "19.3"
+  },
+  "66": {
+    "zone": "eastern_la_noscea",
+    "x": "28.9",
+    "y": "19.3"
+  },
+  "67": {
+    "zone": "eastern_la_noscea",
+    "x": "31.0",
+    "y": "20.0"
+  },
+  "68": {
+    "zone": "eastern_la_noscea",
+    "x": "25.5",
+    "y": "20.4"
+  },
+  "69": {
+    "zone": "eastern_la_noscea",
+    "x": "28.6",
+    "y": "20.6"
+  },
+  "70": {
+    "zone": "eastern_la_noscea",
+    "x": "29.7",
+    "y": "21.4"
+  },
+  "71": {
+    "zone": "eastern_la_noscea",
+    "x": "25.4",
+    "y": "21.8"
+  },
+  "72": {
+    "zone": "eastern_la_noscea",
+    "x": "27.5",
+    "y": "25.0"
+  },
+  "73": {
+    "zone": "eastern_la_noscea",
+    "x": "30.1",
+    "y": "25.0"
+  },
+  "74": {
+    "zone": "eastern_la_noscea",
+    "x": "22.2",
+    "y": "25.2"
+  },
+  "75": {
+    "zone": "eastern_la_noscea",
+    "x": "20.3",
+    "y": "25.2"
+  },
+  "76": {
+    "zone": "eastern_la_noscea",
+    "x": "18.3",
+    "y": "26.2"
+  },
+  "77": {
+    "zone": "eastern_la_noscea",
+    "x": "28.1",
+    "y": "26.5"
+  },
+  "78": {
+    "zone": "eastern_la_noscea",
+    "x": "30.7",
+    "y": "26.7"
+  },
+  "79": {
+    "zone": "eastern_la_noscea",
+    "x": "32.1",
+    "y": "27.2"
+  },
+  "80": {
+    "zone": "eastern_la_noscea",
+    "x": "17.9",
+    "y": "27.5"
+  },
+  "81": {
+    "zone": "eastern_la_noscea",
+    "x": "28.3",
+    "y": "28.0"
+  },
+  "82": {
+    "zone": "eastern_la_noscea",
+    "x": "21.5",
+    "y": "28.3"
+  },
+  "83": {
+    "zone": "eastern_la_noscea",
+    "x": "14.8",
+    "y": "28.8"
+  },
+  "84": {
+    "zone": "eastern_la_noscea",
+    "x": "21.3",
+    "y": "29.6"
+  },
+  "85": {
+    "zone": "eastern_la_noscea",
+    "x": "17.4",
+    "y": "29.9"
+  },
+  "86": {
+    "zone": "eastern_la_noscea",
+    "x": "15.0",
+    "y": "30.6"
+  },
+  "87": {
+    "zone": "eastern_la_noscea",
+    "x": "26.6",
+    "y": "30.9"
+  },
+  "88": {
+    "zone": "eastern_la_noscea",
+    "x": "21.3",
+    "y": "31.0"
+  },
+  "89": {
+    "zone": "eastern_la_noscea",
+    "x": "19.5",
+    "y": "31.3"
+  },
+  "90": {
+    "zone": "eastern_la_noscea",
+    "x": "16.5",
+    "y": "32.7"
+  },
+  "91": {
+    "zone": "eastern_la_noscea",
+    "x": "20.5",
+    "y": "33.2"
+  },
+  "92": {
+    "zone": "eastern_la_noscea",
+    "x": "26.7",
+    "y": "33.2"
+  },
+  "93": {
+    "zone": "eastern_la_noscea",
+    "x": "25.9",
+    "y": "33.8"
+  },
+  "94": {
+    "zone": "eastern_la_noscea",
+    "x": "17.0",
+    "y": "33.9"
+  },
+  "95": {
+    "zone": "eastern_la_noscea",
+    "x": "28.9",
+    "y": "35.6"
+  },
+  "96": {
+    "zone": "eastern_la_noscea",
+    "x": "31.8",
+    "y": "36.2"
+  },
+  "97": {
+    "zone": "western_la_noscea",
+    "x": "29.7",
+    "y": "21.2"
+  },
+  "98": {
+    "zone": "western_la_noscea",
+    "x": "26.7",
+    "y": "25.9"
+  },
+  "99": {
+    "zone": "western_la_noscea",
+    "x": "27.4",
+    "y": "28.5"
+  },
+  "100": {
+    "zone": "western_la_noscea",
+    "x": "37.8",
+    "y": "29.4"
+  },
+  "101": {
+    "zone": "western_la_noscea",
+    "x": "15.6",
+    "y": "29.6"
+  },
+  "102": {
+    "zone": "western_la_noscea",
+    "x": "34.5",
+    "y": "31.8"
+  },
+  "103": {
+    "zone": "western_la_noscea",
+    "x": "14.6",
+    "y": "14.2"
+  },
+  "104": {
+    "zone": "western_la_noscea",
+    "x": "16.1",
+    "y": "14.5"
+  },
+  "105": {
+    "zone": "western_la_noscea",
+    "x": "12.9",
+    "y": "14.5"
+  },
+  "106": {
+    "zone": "western_la_noscea",
+    "x": "14.2",
+    "y": "15.8"
+  },
+  "107": {
+    "zone": "western_la_noscea",
+    "x": "14.3",
+    "y": "17.1"
+  },
+  "108": {
+    "zone": "western_la_noscea",
+    "x": "20.2",
+    "y": "18.4"
+  },
+  "109": {
+    "zone": "western_la_noscea",
+    "x": "17.1",
+    "y": "19.4"
+  },
+  "110": {
+    "zone": "western_la_noscea",
+    "x": "19.6",
+    "y": "19.5"
+  },
+  "111": {
+    "zone": "western_la_noscea",
+    "x": "23.1",
+    "y": "21.7"
+  },
+  "112": {
+    "zone": "western_la_noscea",
+    "x": "19.8",
+    "y": "21.9"
+  },
+  "113": {
+    "zone": "western_la_noscea",
+    "x": "24.7",
+    "y": "22.7"
+  },
+  "114": {
+    "zone": "western_la_noscea",
+    "x": "26.1",
+    "y": "23.5"
+  },
+  "115": {
+    "zone": "western_la_noscea",
+    "x": "27.6",
+    "y": "24.0"
+  },
+  "116": {
+    "zone": "western_la_noscea",
+    "x": "23.3",
+    "y": "24.6"
+  },
+  "117": {
+    "zone": "western_la_noscea",
+    "x": "29.0",
+    "y": "25.2"
+  },
+  "118": {
+    "zone": "western_la_noscea",
+    "x": "31.2",
+    "y": "27.4"
+  },
+  "119": {
+    "zone": "western_la_noscea",
+    "x": "34.0",
+    "y": "28.1"
+  },
+  "120": {
+    "zone": "western_la_noscea",
+    "x": "31.8",
+    "y": "28.7"
+  },
+  "121": {
+    "zone": "western_la_noscea",
+    "x": "30.8",
+    "y": "28.8"
+  },
+  "122": {
+    "zone": "western_la_noscea",
+    "x": "33.0",
+    "y": "29.8"
+  },
+  "123": {
+    "zone": "western_la_noscea",
+    "x": "16.1",
+    "y": "34.4"
+  },
+  "124": {
+    "zone": "western_la_noscea",
+    "x": "14.0",
+    "y": "35.2"
+  },
+  "125": {
+    "zone": "western_la_noscea",
+    "x": "17.0",
+    "y": "36.0"
+  },
+  "126": {
+    "zone": "upper_la_noscea",
+    "x": "27.0",
+    "y": "16.9"
+  },
+  "127": {
+    "zone": "upper_la_noscea",
+    "x": "14.9",
+    "y": "21.1"
+  },
+  "128": {
+    "zone": "upper_la_noscea",
+    "x": "31.2",
+    "y": "22.9"
+  },
+  "129": {
+    "zone": "upper_la_noscea",
+    "x": "35.9",
+    "y": "26.1"
+  },
+  "130": {
+    "zone": "upper_la_noscea",
+    "x": "11.2",
+    "y": "27.9"
+  },
+  "131": {
+    "zone": "upper_la_noscea",
+    "x": "27.7",
+    "y": "19.9"
+  },
+  "132": {
+    "zone": "upper_la_noscea",
+    "x": "29.0",
+    "y": "21.2"
+  },
+  "133": {
+    "zone": "upper_la_noscea",
+    "x": "28.2",
+    "y": "21.4"
+  },
+  "134": {
+    "zone": "upper_la_noscea",
+    "x": "10.5",
+    "y": "21.4"
+  },
+  "135": {
+    "zone": "upper_la_noscea",
+    "x": "12.1",
+    "y": "21.7"
+  },
+  "136": {
+    "zone": "upper_la_noscea",
+    "x": "28.7",
+    "y": "22.2"
+  },
+  "137": {
+    "zone": "upper_la_noscea",
+    "x": "11.6",
+    "y": "22.7"
+  },
+  "138": {
+    "zone": "upper_la_noscea",
+    "x": "12.6",
+    "y": "23.5"
+  },
+  "139": {
+    "zone": "upper_la_noscea",
+    "x": "35.2",
+    "y": "23.7"
+  },
+  "140": {
+    "zone": "upper_la_noscea",
+    "x": "27.3",
+    "y": "23.7"
+  },
+  "141": {
+    "zone": "upper_la_noscea",
+    "x": "29.5",
+    "y": "23.9"
+  },
+  "142": {
+    "zone": "upper_la_noscea",
+    "x": "33.4",
+    "y": "24.1"
+  },
+  "143": {
+    "zone": "upper_la_noscea",
+    "x": "30.4",
+    "y": "25.3"
+  },
+  "144": {
+    "zone": "upper_la_noscea",
+    "x": "28.0",
+    "y": "25.6"
+  },
+  "145": {
+    "zone": "upper_la_noscea",
+    "x": "12.7",
+    "y": "25.7"
+  },
+  "146": {
+    "zone": "upper_la_noscea",
+    "x": "33.2",
+    "y": "25.8"
+  },
+  "147": {
+    "zone": "upper_la_noscea",
+    "x": "13.8",
+    "y": "25.9"
+  },
+  "148": {
+    "zone": "western_thanalan",
+    "x": "10.6",
+    "y": "15.0"
+  },
+  "149": {
+    "zone": "western_thanalan",
+    "x": "22.8",
+    "y": "16.9"
+  },
+  "150": {
+    "zone": "western_thanalan",
+    "x": "26.9",
+    "y": "20.9"
+  },
+  "151": {
+    "zone": "western_thanalan",
+    "x": "31.4",
+    "y": "24.7"
+  },
+  "152": {
+    "zone": "western_thanalan",
+    "x": "27.9",
+    "y": "26.8"
+  },
+  "153": {
+    "zone": "western_thanalan",
+    "x": "10.3",
+    "y": "5.2"
+  },
+  "154": {
+    "zone": "western_thanalan",
+    "x": "8.4",
+    "y": "5.5"
+  },
+  "155": {
+    "zone": "western_thanalan",
+    "x": "12.1",
+    "y": "5.9"
+  },
+  "156": {
+    "zone": "western_thanalan",
+    "x": "15.0",
+    "y": "6.0"
+  },
+  "157": {
+    "zone": "western_thanalan",
+    "x": "10.2",
+    "y": "6.4"
+  },
+  "158": {
+    "zone": "western_thanalan",
+    "x": "12.0",
+    "y": "7.5"
+  },
+  "159": {
+    "zone": "western_thanalan",
+    "x": "14.1",
+    "y": "7.8"
+  },
+  "160": {
+    "zone": "western_thanalan",
+    "x": "18.3",
+    "y": "15.0"
+  },
+  "161": {
+    "zone": "western_thanalan",
+    "x": "16.9",
+    "y": "16.5"
+  },
+  "162": {
+    "zone": "western_thanalan",
+    "x": "26.8",
+    "y": "16.9"
+  },
+  "163": {
+    "zone": "western_thanalan",
+    "x": "18.3",
+    "y": "17.4"
+  },
+  "164": {
+    "zone": "western_thanalan",
+    "x": "26.2",
+    "y": "19.2"
+  },
+  "165": {
+    "zone": "western_thanalan",
+    "x": "22.8",
+    "y": "20.1"
+  },
+  "166": {
+    "zone": "western_thanalan",
+    "x": "21.9",
+    "y": "22.0"
+  },
+  "167": {
+    "zone": "western_thanalan",
+    "x": "21.2",
+    "y": "24.0"
+  },
+  "168": {
+    "zone": "western_thanalan",
+    "x": "22.3",
+    "y": "24.0"
+  },
+  "169": {
+    "zone": "western_thanalan",
+    "x": "22.7",
+    "y": "24.7"
+  },
+  "170": {
+    "zone": "western_thanalan",
+    "x": "20.7",
+    "y": "25.6"
+  },
+  "171": {
+    "zone": "western_thanalan",
+    "x": "26.1",
+    "y": "26.3"
+  },
+  "172": {
+    "zone": "western_thanalan",
+    "x": "21.3",
+    "y": "27.8"
+  },
+  "173": {
+    "zone": "western_thanalan",
+    "x": "20.3",
+    "y": "29.3"
+  },
+  "174": {
+    "zone": "western_thanalan",
+    "x": "18.9",
+    "y": "29.4"
+  },
+  "175": {
+    "zone": "central_thanalan",
+    "x": "21.0",
+    "y": "11.3"
+  },
+  "176": {
+    "zone": "central_thanalan",
+    "x": "30.8",
+    "y": "17.6"
+  },
+  "177": {
+    "zone": "central_thanalan",
+    "x": "21.2",
+    "y": "18.2"
+  },
+  "178": {
+    "zone": "central_thanalan",
+    "x": "13.1",
+    "y": "23.4"
+  },
+  "179": {
+    "zone": "central_thanalan",
+    "x": "19.1",
+    "y": "28.3"
+  },
+  "180": {
+    "zone": "central_thanalan",
+    "x": "21.5",
+    "y": "32.7"
+  },
+  "181": {
+    "zone": "central_thanalan",
+    "x": "26.2",
+    "y": "35.0"
+  },
+  "182": {
+    "zone": "central_thanalan",
+    "x": "16.3",
+    "y": "12.4"
+  },
+  "183": {
+    "zone": "central_thanalan",
+    "x": "18.0",
+    "y": "13.5"
+  },
+  "184": {
+    "zone": "central_thanalan",
+    "x": "21.7",
+    "y": "13.6"
+  },
+  "185": {
+    "zone": "central_thanalan",
+    "x": "21.9",
+    "y": "15.6"
+  },
+  "186": {
+    "zone": "central_thanalan",
+    "x": "16.6",
+    "y": "16.4"
+  },
+  "187": {
+    "zone": "central_thanalan",
+    "x": "20.8",
+    "y": "16.4"
+  },
+  "188": {
+    "zone": "central_thanalan",
+    "x": "18.2",
+    "y": "17.5"
+  },
+  "189": {
+    "zone": "central_thanalan",
+    "x": "25.4",
+    "y": "17.9"
+  },
+  "190": {
+    "zone": "central_thanalan",
+    "x": "27.7",
+    "y": "18.0"
+  },
+  "191": {
+    "zone": "central_thanalan",
+    "x": "17.9",
+    "y": "18.9"
+  },
+  "192": {
+    "zone": "central_thanalan",
+    "x": "16.3",
+    "y": "19.5"
+  },
+  "193": {
+    "zone": "central_thanalan",
+    "x": "29.5",
+    "y": "20.9"
+  },
+  "194": {
+    "zone": "central_thanalan",
+    "x": "21.6",
+    "y": "21.1"
+  },
+  "195": {
+    "zone": "central_thanalan",
+    "x": "27.2",
+    "y": "21.5"
+  },
+  "196": {
+    "zone": "central_thanalan",
+    "x": "19.1",
+    "y": "21.7"
+  },
+  "197": {
+    "zone": "central_thanalan",
+    "x": "17.0",
+    "y": "23.3"
+  },
+  "198": {
+    "zone": "central_thanalan",
+    "x": "19.5",
+    "y": "23.7"
+  },
+  "199": {
+    "zone": "central_thanalan",
+    "x": "18.9",
+    "y": "25.2"
+  },
+  "200": {
+    "zone": "central_thanalan",
+    "x": "20.5",
+    "y": "26.1"
+  },
+  "201": {
+    "zone": "central_thanalan",
+    "x": "25.8",
+    "y": "29.8"
+  },
+  "202": {
+    "zone": "central_thanalan",
+    "x": "22.4",
+    "y": "31.4"
+  },
+  "203": {
+    "zone": "central_thanalan",
+    "x": "23.9",
+    "y": "31.9"
+  },
+  "204": {
+    "zone": "central_thanalan",
+    "x": "23.7",
+    "y": "35.0"
+  },
+  "205": {
+    "zone": "eastern_thanalan",
+    "x": "28.9",
+    "y": "15.5"
+  },
+  "206": {
+    "zone": "eastern_thanalan",
+    "x": "13.8",
+    "y": "24.3"
+  },
+  "207": {
+    "zone": "eastern_thanalan",
+    "x": "9.9",
+    "y": "28.5"
+  },
+  "208": {
+    "zone": "eastern_thanalan",
+    "x": "17.9",
+    "y": "31.3"
+  },
+  "209": {
+    "zone": "eastern_thanalan",
+    "x": "12.8",
+    "y": "15.9"
+  },
+  "210": {
+    "zone": "eastern_thanalan",
+    "x": "14.6",
+    "y": "16.3"
+  },
+  "211": {
+    "zone": "eastern_thanalan",
+    "x": "29.6",
+    "y": "17.3"
+  },
+  "212": {
+    "zone": "eastern_thanalan",
+    "x": "25.8",
+    "y": "17.6"
+  },
+  "213": {
+    "zone": "eastern_thanalan",
+    "x": "27.3",
+    "y": "17.9"
+  },
+  "214": {
+    "zone": "eastern_thanalan",
+    "x": "14.7",
+    "y": "18.7"
+  },
+  "215": {
+    "zone": "eastern_thanalan",
+    "x": "12.7",
+    "y": "18.9"
+  },
+  "216": {
+    "zone": "eastern_thanalan",
+    "x": "24.2",
+    "y": "19.0"
+  },
+  "217": {
+    "zone": "eastern_thanalan",
+    "x": "10.4",
+    "y": "19.1"
+  },
+  "218": {
+    "zone": "eastern_thanalan",
+    "x": "26.7",
+    "y": "19.2"
+  },
+  "219": {
+    "zone": "eastern_thanalan",
+    "x": "22.8",
+    "y": "19.6"
+  },
+  "220": {
+    "zone": "eastern_thanalan",
+    "x": "17.4",
+    "y": "20.0"
+  },
+  "221": {
+    "zone": "eastern_thanalan",
+    "x": "15.7",
+    "y": "20.1"
+  },
+  "222": {
+    "zone": "eastern_thanalan",
+    "x": "23.9",
+    "y": "21.3"
+  },
+  "223": {
+    "zone": "eastern_thanalan",
+    "x": "28.0",
+    "y": "21.3"
+  },
+  "224": {
+    "zone": "eastern_thanalan",
+    "x": "17.5",
+    "y": "21.4"
+  },
+  "225": {
+    "zone": "eastern_thanalan",
+    "x": "19.0",
+    "y": "22.5"
+  },
+  "226": {
+    "zone": "eastern_thanalan",
+    "x": "23.4",
+    "y": "22.9"
+  },
+  "227": {
+    "zone": "eastern_thanalan",
+    "x": "25.0",
+    "y": "23.2"
+  },
+  "228": {
+    "zone": "eastern_thanalan",
+    "x": "19.8",
+    "y": "24.3"
+  },
+  "229": {
+    "zone": "eastern_thanalan",
+    "x": "17.4",
+    "y": "24.7"
+  },
+  "230": {
+    "zone": "eastern_thanalan",
+    "x": "26.7",
+    "y": "25.0"
+  },
+  "231": {
+    "zone": "eastern_thanalan",
+    "x": "17.9",
+    "y": "25.5"
+  },
+  "232": {
+    "zone": "eastern_thanalan",
+    "x": "25.4",
+    "y": "25.6"
+  },
+  "233": {
+    "zone": "eastern_thanalan",
+    "x": "28.0",
+    "y": "25.8"
+  },
+  "234": {
+    "zone": "eastern_thanalan",
+    "x": "16.6",
+    "y": "25.9"
+  },
+  "235": {
+    "zone": "eastern_thanalan",
+    "x": "14.6",
+    "y": "26.1"
+  },
+  "236": {
+    "zone": "eastern_thanalan",
+    "x": "23.4",
+    "y": "26.7"
+  },
+  "237": {
+    "zone": "eastern_thanalan",
+    "x": "29.3",
+    "y": "26.7"
+  },
+  "238": {
+    "zone": "eastern_thanalan",
+    "x": "15.4",
+    "y": "26.9"
+  },
+  "239": {
+    "zone": "eastern_thanalan",
+    "x": "17.4",
+    "y": "28.0"
+  },
+  "240": {
+    "zone": "eastern_thanalan",
+    "x": "19.6",
+    "y": "28.4"
+  },
+  "241": {
+    "zone": "eastern_thanalan",
+    "x": "20.4",
+    "y": "28.5"
+  },
+  "242": {
+    "zone": "eastern_thanalan",
+    "x": "12.9",
+    "y": "29.0"
+  },
+  "243": {
+    "zone": "southern_thanalan",
+    "x": "20.8",
+    "y": "7.2"
+  },
+  "244": {
+    "zone": "southern_thanalan",
+    "x": "12.8",
+    "y": "12.9"
+  },
+  "245": {
+    "zone": "southern_thanalan",
+    "x": "18.3",
+    "y": "13.2"
+  },
+  "246": {
+    "zone": "southern_thanalan",
+    "x": "15.0",
+    "y": "29.6"
+  },
+  "247": {
+    "zone": "southern_thanalan",
+    "x": "23.2",
+    "y": "7.9"
+  },
+  "248": {
+    "zone": "southern_thanalan",
+    "x": "24.6",
+    "y": "9.3"
+  },
+  "249": {
+    "zone": "southern_thanalan",
+    "x": "18.0",
+    "y": "10.2"
+  },
+  "250": {
+    "zone": "southern_thanalan",
+    "x": "21.3",
+    "y": "10.8"
+  },
+  "251": {
+    "zone": "southern_thanalan",
+    "x": "18.3",
+    "y": "11.2"
+  },
+  "252": {
+    "zone": "southern_thanalan",
+    "x": "24.6",
+    "y": "11.5"
+  },
+  "253": {
+    "zone": "southern_thanalan",
+    "x": "17.2",
+    "y": "11.7"
+  },
+  "254": {
+    "zone": "southern_thanalan",
+    "x": "23.8",
+    "y": "12.4"
+  },
+  "255": {
+    "zone": "southern_thanalan",
+    "x": "17.2",
+    "y": "16.9"
+  },
+  "256": {
+    "zone": "southern_thanalan",
+    "x": "19.6",
+    "y": "17.2"
+  },
+  "257": {
+    "zone": "southern_thanalan",
+    "x": "31.0",
+    "y": "18.4"
+  },
+  "258": {
+    "zone": "southern_thanalan",
+    "x": "19.7",
+    "y": "19.3"
+  },
+  "259": {
+    "zone": "southern_thanalan",
+    "x": "32.9",
+    "y": "19.9"
+  },
+  "260": {
+    "zone": "southern_thanalan",
+    "x": "16.0",
+    "y": "20.3"
+  },
+  "261": {
+    "zone": "southern_thanalan",
+    "x": "28.5",
+    "y": "20.8"
+  },
+  "262": {
+    "zone": "southern_thanalan",
+    "x": "21.4",
+    "y": "20.8"
+  },
+  "263": {
+    "zone": "southern_thanalan",
+    "x": "18.4",
+    "y": "21.2"
+  },
+  "264": {
+    "zone": "southern_thanalan",
+    "x": "24.2",
+    "y": "21.3"
+  },
+  "265": {
+    "zone": "southern_thanalan",
+    "x": "21.1",
+    "y": "22.9"
+  },
+  "266": {
+    "zone": "southern_thanalan",
+    "x": "18.5",
+    "y": "22.9"
+  },
+  "267": {
+    "zone": "southern_thanalan",
+    "x": "16.7",
+    "y": "23.2"
+  },
+  "268": {
+    "zone": "southern_thanalan",
+    "x": "16.0",
+    "y": "24.5"
+  },
+  "269": {
+    "zone": "southern_thanalan",
+    "x": "19.8",
+    "y": "24.7"
+  },
+  "270": {
+    "zone": "southern_thanalan",
+    "x": "24.4",
+    "y": "24.9"
+  },
+  "271": {
+    "zone": "southern_thanalan",
+    "x": "17.0",
+    "y": "25.8"
+  },
+  "272": {
+    "zone": "southern_thanalan",
+    "x": "21.2",
+    "y": "26.4"
+  },
+  "273": {
+    "zone": "southern_thanalan",
+    "x": "20.3",
+    "y": "28.6"
+  },
+  "274": {
+    "zone": "southern_thanalan",
+    "x": "21.6",
+    "y": "29.9"
+  },
+  "275": {
+    "zone": "southern_thanalan",
+    "x": "23.9",
+    "y": "30.5"
+  },
+  "276": {
+    "zone": "southern_thanalan",
+    "x": "18.9",
+    "y": "30.6"
+  },
+  "277": {
+    "zone": "southern_thanalan",
+    "x": "21.2",
+    "y": "32.2"
+  },
+  "278": {
+    "zone": "southern_thanalan",
+    "x": "16.9",
+    "y": "33.1"
+  },
+  "279": {
+    "zone": "southern_thanalan",
+    "x": "23.5",
+    "y": "33.3"
+  },
+  "280": {
+    "zone": "southern_thanalan",
+    "x": "21.8",
+    "y": "34.3"
+  },
+  "281": {
+    "zone": "southern_thanalan",
+    "x": "28.5",
+    "y": "34.8"
+  },
+  "282": {
+    "zone": "southern_thanalan",
+    "x": "13.8",
+    "y": "34.9"
+  },
+  "283": {
+    "zone": "southern_thanalan",
+    "x": "16.1",
+    "y": "36.8"
+  },
+  "284": {
+    "zone": "southern_thanalan",
+    "x": "24.5",
+    "y": "37.0"
+  },
+  "285": {
+    "zone": "southern_thanalan",
+    "x": "19.1",
+    "y": "38.4"
+  },
+  "286": {
+    "zone": "southern_thanalan",
+    "x": "22.5",
+    "y": "38.7"
+  },
+  "287": {
+    "zone": "southern_thanalan",
+    "x": "14.8",
+    "y": "38.9"
+  },
+  "288": {
+    "zone": "southern_thanalan",
+    "x": "25.1",
+    "y": "40.8"
+  },
+  "289": {
+    "zone": "northern_thanalan",
+    "x": "19.6",
+    "y": "13.2"
+  },
+  "290": {
+    "zone": "northern_thanalan",
+    "x": "21.0",
+    "y": "20.9"
+  },
+  "291": {
+    "zone": "northern_thanalan",
+    "x": "21.9",
+    "y": "30.6"
+  },
+  "292": {
+    "zone": "northern_thanalan",
+    "x": "22.2",
+    "y": "31.9"
+  },
+  "293": {
+    "zone": "northern_thanalan",
+    "x": "16.0",
+    "y": "14.6"
+  },
+  "294": {
+    "zone": "northern_thanalan",
+    "x": "17.3",
+    "y": "15.7"
+  },
+  "295": {
+    "zone": "northern_thanalan",
+    "x": "16.0",
+    "y": "16.0"
+  },
+  "296": {
+    "zone": "northern_thanalan",
+    "x": "19.0",
+    "y": "16.8"
+  },
+  "297": {
+    "zone": "northern_thanalan",
+    "x": "16.8",
+    "y": "17.0"
+  },
+  "298": {
+    "zone": "northern_thanalan",
+    "x": "18.2",
+    "y": "17.5"
+  },
+  "299": {
+    "zone": "northern_thanalan",
+    "x": "18.7",
+    "y": "18.0"
+  },
+  "300": {
+    "zone": "northern_thanalan",
+    "x": "15.4",
+    "y": "18.5"
+  },
+  "301": {
+    "zone": "northern_thanalan",
+    "x": "16.3",
+    "y": "19.4"
+  },
+  "302": {
+    "zone": "northern_thanalan",
+    "x": "23.9",
+    "y": "22.8"
+  },
+  "303": {
+    "zone": "northern_thanalan",
+    "x": "24.3",
+    "y": "23.2"
+  },
+  "304": {
+    "zone": "northern_thanalan",
+    "x": "23.6",
+    "y": "24.1"
+  },
+  "305": {
+    "zone": "northern_thanalan",
+    "x": "21.1",
+    "y": "25.0"
+  },
+  "306": {
+    "zone": "northern_thanalan",
+    "x": "23.6",
+    "y": "25.3"
+  },
+  "307": {
+    "zone": "northern_thanalan",
+    "x": "23.4",
+    "y": "26.3"
+  },
+  "308": {
+    "zone": "northern_thanalan",
+    "x": "22.2",
+    "y": "27.0"
+  },
+  "309": {
+    "zone": "northern_thanalan",
+    "x": "20.6",
+    "y": "27.8"
+  },
+  "310": {
+    "zone": "central_shroud",
+    "x": "11.4",
+    "y": "14.2"
+  },
+  "311": {
+    "zone": "central_shroud",
+    "x": "24.1",
+    "y": "15.4"
+  },
+  "312": {
+    "zone": "central_shroud",
+    "x": "15.4",
+    "y": "15.9"
+  },
+  "313": {
+    "zone": "central_shroud",
+    "x": "29.4",
+    "y": "17.7"
+  },
+  "314": {
+    "zone": "central_shroud",
+    "x": "21.7",
+    "y": "22.2"
+  },
+  "315": {
+    "zone": "central_shroud",
+    "x": "25.9",
+    "y": "28.0"
+  },
+  "316": {
+    "zone": "central_shroud",
+    "x": "24.6",
+    "y": "32.4"
+  },
+  "317": {
+    "zone": "central_shroud",
+    "x": "28.7",
+    "y": "14.5"
+  },
+  "318": {
+    "zone": "central_shroud",
+    "x": "21.7",
+    "y": "16.3"
+  },
+  "319": {
+    "zone": "central_shroud",
+    "x": "9.5",
+    "y": "16.9"
+  },
+  "320": {
+    "zone": "central_shroud",
+    "x": "16.7",
+    "y": "17.8"
+  },
+  "321": {
+    "zone": "central_shroud",
+    "x": "19.1",
+    "y": "18.3"
+  },
+  "322": {
+    "zone": "central_shroud",
+    "x": "14.1",
+    "y": "18.5"
+  },
+  "323": {
+    "zone": "central_shroud",
+    "x": "31.1",
+    "y": "18.6"
+  },
+  "324": {
+    "zone": "central_shroud",
+    "x": "10.0",
+    "y": "18.9"
+  },
+  "325": {
+    "zone": "central_shroud",
+    "x": "12.1",
+    "y": "19.4"
+  },
+  "326": {
+    "zone": "central_shroud",
+    "x": "29.1",
+    "y": "19.4"
+  },
+  "327": {
+    "zone": "central_shroud",
+    "x": "14.2",
+    "y": "19.5"
+  },
+  "328": {
+    "zone": "central_shroud",
+    "x": "15.8",
+    "y": "19.7"
+  },
+  "329": {
+    "zone": "central_shroud",
+    "x": "26.7",
+    "y": "20.6"
+  },
+  "330": {
+    "zone": "central_shroud",
+    "x": "12.8",
+    "y": "20.8"
+  },
+  "331": {
+    "zone": "central_shroud",
+    "x": "16.0",
+    "y": "21.2"
+  },
+  "332": {
+    "zone": "central_shroud",
+    "x": "10.4",
+    "y": "21.7"
+  },
+  "333": {
+    "zone": "central_shroud",
+    "x": "15.0",
+    "y": "21.8"
+  },
+  "334": {
+    "zone": "central_shroud",
+    "x": "28.3",
+    "y": "22.0"
+  },
+  "335": {
+    "zone": "central_shroud",
+    "x": "27.0",
+    "y": "22.6"
+  },
+  "336": {
+    "zone": "central_shroud",
+    "x": "29.6",
+    "y": "23.3"
+  },
+  "337": {
+    "zone": "central_shroud",
+    "x": "11.6",
+    "y": "23.6"
+  },
+  "338": {
+    "zone": "central_shroud",
+    "x": "15.9",
+    "y": "24.0"
+  },
+  "339": {
+    "zone": "central_shroud",
+    "x": "22.0",
+    "y": "24.5"
+  },
+  "340": {
+    "zone": "central_shroud",
+    "x": "23.4",
+    "y": "27.5"
+  },
+  "341": {
+    "zone": "central_shroud",
+    "x": "21.6",
+    "y": "30.0"
+  },
+  "342": {
+    "zone": "east_shroud",
+    "x": "9.7",
+    "y": "23.1"
+  },
+  "343": {
+    "zone": "east_shroud",
+    "x": "11.2",
+    "y": "27.4"
+  },
+  "344": {
+    "zone": "east_shroud",
+    "x": "17.8",
+    "y": "27.4"
+  },
+  "345": {
+    "zone": "east_shroud",
+    "x": "18.1",
+    "y": "30.5"
+  },
+  "346": {
+    "zone": "east_shroud",
+    "x": "22.4",
+    "y": "31.3"
+  },
+  "347": {
+    "zone": "east_shroud",
+    "x": "25.0",
+    "y": "9.9"
+  },
+  "348": {
+    "zone": "east_shroud",
+    "x": "26.5",
+    "y": "11.2"
+  },
+  "349": {
+    "zone": "east_shroud",
+    "x": "29.5",
+    "y": "11.5"
+  },
+  "350": {
+    "zone": "east_shroud",
+    "x": "24.4",
+    "y": "11.7"
+  },
+  "351": {
+    "zone": "east_shroud",
+    "x": "28.1",
+    "y": "12.7"
+  },
+  "352": {
+    "zone": "east_shroud",
+    "x": "25.9",
+    "y": "13.1"
+  },
+  "353": {
+    "zone": "east_shroud",
+    "x": "29.9",
+    "y": "13.3"
+  },
+  "354": {
+    "zone": "east_shroud",
+    "x": "24.3",
+    "y": "15.2"
+  },
+  "355": {
+    "zone": "east_shroud",
+    "x": "31.9",
+    "y": "15.4"
+  },
+  "356": {
+    "zone": "east_shroud",
+    "x": "26.7",
+    "y": "16.1"
+  },
+  "357": {
+    "zone": "east_shroud",
+    "x": "24.0",
+    "y": "16.5"
+  },
+  "358": {
+    "zone": "east_shroud",
+    "x": "24.8",
+    "y": "17.4"
+  },
+  "359": {
+    "zone": "east_shroud",
+    "x": "30.3",
+    "y": "17.4"
+  },
+  "360": {
+    "zone": "east_shroud",
+    "x": "27.0",
+    "y": "17.9"
+  },
+  "361": {
+    "zone": "east_shroud",
+    "x": "27.8",
+    "y": "18.7"
+  },
+  "362": {
+    "zone": "east_shroud",
+    "x": "25.7",
+    "y": "20.3"
+  },
+  "363": {
+    "zone": "east_shroud",
+    "x": "29.0",
+    "y": "20.5"
+  },
+  "364": {
+    "zone": "east_shroud",
+    "x": "31.7",
+    "y": "21.5"
+  },
+  "365": {
+    "zone": "east_shroud",
+    "x": "26.6",
+    "y": "21.7"
+  },
+  "366": {
+    "zone": "east_shroud",
+    "x": "16.8",
+    "y": "21.7"
+  },
+  "367": {
+    "zone": "east_shroud",
+    "x": "23.0",
+    "y": "21.7"
+  },
+  "368": {
+    "zone": "east_shroud",
+    "x": "21.2",
+    "y": "21.8"
+  },
+  "369": {
+    "zone": "east_shroud",
+    "x": "27.6",
+    "y": "22.6"
+  },
+  "370": {
+    "zone": "east_shroud",
+    "x": "17.4",
+    "y": "22.9"
+  },
+  "371": {
+    "zone": "east_shroud",
+    "x": "13.6",
+    "y": "23.2"
+  },
+  "372": {
+    "zone": "east_shroud",
+    "x": "25.3",
+    "y": "23.6"
+  },
+  "373": {
+    "zone": "east_shroud",
+    "x": "15.6",
+    "y": "23.9"
+  },
+  "374": {
+    "zone": "east_shroud",
+    "x": "26.4",
+    "y": "24.3"
+  },
+  "375": {
+    "zone": "east_shroud",
+    "x": "27.7",
+    "y": "24.6"
+  },
+  "376": {
+    "zone": "east_shroud",
+    "x": "25.8",
+    "y": "25.2"
+  },
+  "377": {
+    "zone": "east_shroud",
+    "x": "14.4",
+    "y": "25.3"
+  },
+  "378": {
+    "zone": "east_shroud",
+    "x": "19.1",
+    "y": "25.4"
+  },
+  "379": {
+    "zone": "east_shroud",
+    "x": "14.5",
+    "y": "27.6"
+  },
+  "380": {
+    "zone": "east_shroud",
+    "x": "22.0",
+    "y": "28.1"
+  },
+  "381": {
+    "zone": "east_shroud",
+    "x": "20.0",
+    "y": "28.7"
+  },
+  "382": {
+    "zone": "east_shroud",
+    "x": "22.1",
+    "y": "29.6"
+  },
+  "383": {
+    "zone": "east_shroud",
+    "x": "23.5",
+    "y": "30.0"
+  },
+  "384": {
+    "zone": "east_shroud",
+    "x": "23.8",
+    "y": "30.9"
+  },
+  "385": {
+    "zone": "south_shroud",
+    "x": "27.0",
+    "y": "16.3"
+  },
+  "386": {
+    "zone": "south_shroud",
+    "x": "14.2",
+    "y": "16.6"
+  },
+  "387": {
+    "zone": "south_shroud",
+    "x": "25.1",
+    "y": "20.1"
+  },
+  "388": {
+    "zone": "south_shroud",
+    "x": "16.9",
+    "y": "28.6"
+  },
+  "389": {
+    "zone": "south_shroud",
+    "x": "16.0",
+    "y": "35.1"
+  },
+  "390": {
+    "zone": "south_shroud",
+    "x": "27.7",
+    "y": "17.7"
+  },
+  "391": {
+    "zone": "south_shroud",
+    "x": "24.3",
+    "y": "18.3"
+  },
+  "392": {
+    "zone": "south_shroud",
+    "x": "16.9",
+    "y": "18.4"
+  },
+  "393": {
+    "zone": "south_shroud",
+    "x": "18.8",
+    "y": "18.5"
+  },
+  "394": {
+    "zone": "south_shroud",
+    "x": "22.1",
+    "y": "19.3"
+  },
+  "395": {
+    "zone": "south_shroud",
+    "x": "15.8",
+    "y": "19.7"
+  },
+  "396": {
+    "zone": "south_shroud",
+    "x": "26.9",
+    "y": "19.9"
+  },
+  "397": {
+    "zone": "south_shroud",
+    "x": "20.3",
+    "y": "20.5"
+  },
+  "398": {
+    "zone": "south_shroud",
+    "x": "17.0",
+    "y": "21.4"
+  },
+  "399": {
+    "zone": "south_shroud",
+    "x": "21.4",
+    "y": "21.5"
+  },
+  "400": {
+    "zone": "south_shroud",
+    "x": "18.6",
+    "y": "22.0"
+  },
+  "401": {
+    "zone": "south_shroud",
+    "x": "22.6",
+    "y": "22.6"
+  },
+  "402": {
+    "zone": "south_shroud",
+    "x": "27.0",
+    "y": "22.7"
+  },
+  "403": {
+    "zone": "south_shroud",
+    "x": "34.0",
+    "y": "23.1"
+  },
+  "404": {
+    "zone": "south_shroud",
+    "x": "18.3",
+    "y": "23.5"
+  },
+  "405": {
+    "zone": "south_shroud",
+    "x": "16.9",
+    "y": "23.6"
+  },
+  "406": {
+    "zone": "south_shroud",
+    "x": "31.7",
+    "y": "23.7"
+  },
+  "407": {
+    "zone": "south_shroud",
+    "x": "32.7",
+    "y": "23.9"
+  },
+  "408": {
+    "zone": "south_shroud",
+    "x": "23.0",
+    "y": "24.1"
+  },
+  "409": {
+    "zone": "south_shroud",
+    "x": "28.9",
+    "y": "24.6"
+  },
+  "410": {
+    "zone": "south_shroud",
+    "x": "30.5",
+    "y": "25.6"
+  },
+  "411": {
+    "zone": "south_shroud",
+    "x": "22.6",
+    "y": "25.7"
+  },
+  "412": {
+    "zone": "south_shroud",
+    "x": "19.4",
+    "y": "27.4"
+  },
+  "413": {
+    "zone": "south_shroud",
+    "x": "21.4",
+    "y": "27.6"
+  },
+  "414": {
+    "zone": "south_shroud",
+    "x": "16.2",
+    "y": "27.6"
+  },
+  "415": {
+    "zone": "south_shroud",
+    "x": "15.7",
+    "y": "28.5"
+  },
+  "416": {
+    "zone": "south_shroud",
+    "x": "19.0",
+    "y": "28.7"
+  },
+  "417": {
+    "zone": "south_shroud",
+    "x": "17.2",
+    "y": "30.5"
+  },
+  "418": {
+    "zone": "south_shroud",
+    "x": "18.2",
+    "y": "30.9"
+  },
+  "419": {
+    "zone": "south_shroud",
+    "x": "16.3",
+    "y": "32.0"
+  },
+  "420": {
+    "zone": "south_shroud",
+    "x": "17.2",
+    "y": "32.4"
+  },
+  "421": {
+    "zone": "south_shroud",
+    "x": "16.5",
+    "y": "33.0"
+  },
+  "422": {
+    "zone": "north_shroud",
+    "x": "13.6",
+    "y": "24.6"
+  },
+  "423": {
+    "zone": "north_shroud",
+    "x": "30.7",
+    "y": "25.3"
+  },
+  "424": {
+    "zone": "north_shroud",
+    "x": "20.6",
+    "y": "26.1"
+  },
+  "425": {
+    "zone": "north_shroud",
+    "x": "21.8",
+    "y": "32.0"
+  },
+  "426": {
+    "zone": "north_shroud",
+    "x": "23.4",
+    "y": "19.9"
+  },
+  "427": {
+    "zone": "north_shroud",
+    "x": "24.4",
+    "y": "20.3"
+  },
+  "428": {
+    "zone": "north_shroud",
+    "x": "18.6",
+    "y": "20.4"
+  },
+  "429": {
+    "zone": "north_shroud",
+    "x": "22.6",
+    "y": "20.7"
+  },
+  "430": {
+    "zone": "north_shroud",
+    "x": "28.6",
+    "y": "21.6"
+  },
+  "431": {
+    "zone": "north_shroud",
+    "x": "27.6",
+    "y": "22.2"
+  },
+  "432": {
+    "zone": "north_shroud",
+    "x": "22.3",
+    "y": "22.3"
+  },
+  "433": {
+    "zone": "north_shroud",
+    "x": "25.9",
+    "y": "22.7"
+  },
+  "434": {
+    "zone": "north_shroud",
+    "x": "22.1",
+    "y": "23.8"
+  },
+  "435": {
+    "zone": "north_shroud",
+    "x": "27.9",
+    "y": "24.3"
+  },
+  "436": {
+    "zone": "north_shroud",
+    "x": "25.3",
+    "y": "24.6"
+  },
+  "437": {
+    "zone": "north_shroud",
+    "x": "16.7",
+    "y": "25.4"
+  },
+  "438": {
+    "zone": "north_shroud",
+    "x": "24.7",
+    "y": "25.7"
+  },
+  "439": {
+    "zone": "north_shroud",
+    "x": "25.8",
+    "y": "26.0"
+  },
+  "440": {
+    "zone": "north_shroud",
+    "x": "18.2",
+    "y": "27.0"
+  },
+  "441": {
+    "zone": "north_shroud",
+    "x": "27.0",
+    "y": "27.2"
+  },
+  "442": {
+    "zone": "north_shroud",
+    "x": "16.2",
+    "y": "27.5"
+  },
+  "443": {
+    "zone": "north_shroud",
+    "x": "22.4",
+    "y": "28.1"
+  },
+  "444": {
+    "zone": "north_shroud",
+    "x": "15.9",
+    "y": "28.2"
+  },
+  "445": {
+    "zone": "north_shroud",
+    "x": "24.5",
+    "y": "28.3"
+  },
+  "446": {
+    "zone": "north_shroud",
+    "x": "19.4",
+    "y": "28.6"
+  },
+  "447": {
+    "zone": "north_shroud",
+    "x": "18.2",
+    "y": "28.9"
+  },
+  "448": {
+    "zone": "north_shroud",
+    "x": "21.5",
+    "y": "30.0"
+  },
+  "449": {
+    "zone": "coerthas_central_highlands",
+    "x": "18.2",
+    "y": "15.0"
+  },
+  "450": {
+    "zone": "coerthas_central_highlands",
+    "x": "26.0",
+    "y": "16.8"
+  },
+  "451": {
+    "zone": "coerthas_central_highlands",
+    "x": "21.8",
+    "y": "33.2"
+  },
+  "452": {
+    "zone": "coerthas_central_highlands",
+    "x": "17.1",
+    "y": "35.6"
+  },
+  "453": {
+    "zone": "coerthas_central_highlands",
+    "x": "32.1",
+    "y": "7.1"
+  },
+  "454": {
+    "zone": "coerthas_central_highlands",
+    "x": "28.9",
+    "y": "7.7"
+  },
+  "455": {
+    "zone": "coerthas_central_highlands",
+    "x": "22.9",
+    "y": "8.0"
+  },
+  "456": {
+    "zone": "coerthas_central_highlands",
+    "x": "24.6",
+    "y": "9.1"
+  },
+  "457": {
+    "zone": "coerthas_central_highlands",
+    "x": "30.1",
+    "y": "10.6"
+  },
+  "458": {
+    "zone": "coerthas_central_highlands",
+    "x": "25.3",
+    "y": "11.2"
+  },
+  "459": {
+    "zone": "coerthas_central_highlands",
+    "x": "28.1",
+    "y": "11.4"
+  },
+  "460": {
+    "zone": "coerthas_central_highlands",
+    "x": "8.9",
+    "y": "11.9"
+  },
+  "461": {
+    "zone": "coerthas_central_highlands",
+    "x": "30.1",
+    "y": "12.6"
+  },
+  "462": {
+    "zone": "coerthas_central_highlands",
+    "x": "10.8",
+    "y": "12.8"
+  },
+  "463": {
+    "zone": "coerthas_central_highlands",
+    "x": "27.0",
+    "y": "13.4"
+  },
+  "464": {
+    "zone": "coerthas_central_highlands",
+    "x": "24.8",
+    "y": "13.5"
+  },
+  "465": {
+    "zone": "coerthas_central_highlands",
+    "x": "8.9",
+    "y": "13.5"
+  },
+  "466": {
+    "zone": "coerthas_central_highlands",
+    "x": "11.7",
+    "y": "14.2"
+  },
+  "467": {
+    "zone": "coerthas_central_highlands",
+    "x": "31.5",
+    "y": "14.3"
+  },
+  "468": {
+    "zone": "coerthas_central_highlands",
+    "x": "8.8",
+    "y": "14.8"
+  },
+  "469": {
+    "zone": "coerthas_central_highlands",
+    "x": "28.4",
+    "y": "14.8"
+  },
+  "470": {
+    "zone": "coerthas_central_highlands",
+    "x": "35.1",
+    "y": "15.3"
+  },
+  "471": {
+    "zone": "coerthas_central_highlands",
+    "x": "4.4",
+    "y": "15.5"
+  },
+  "472": {
+    "zone": "coerthas_central_highlands",
+    "x": "5.2",
+    "y": "16.0"
+  },
+  "473": {
+    "zone": "coerthas_central_highlands",
+    "x": "20.6",
+    "y": "16.2"
+  },
+  "474": {
+    "zone": "coerthas_central_highlands",
+    "x": "4.1",
+    "y": "16.6"
+  },
+  "475": {
+    "zone": "coerthas_central_highlands",
+    "x": "31.9",
+    "y": "17.0"
+  },
+  "476": {
+    "zone": "coerthas_central_highlands",
+    "x": "14.3",
+    "y": "18.0"
+  },
+  "477": {
+    "zone": "coerthas_central_highlands",
+    "x": "5.6",
+    "y": "18.1"
+  },
+  "478": {
+    "zone": "coerthas_central_highlands",
+    "x": "10.5",
+    "y": "18.2"
+  },
+  "479": {
+    "zone": "coerthas_central_highlands",
+    "x": "15.4",
+    "y": "18.5"
+  },
+  "480": {
+    "zone": "coerthas_central_highlands",
+    "x": "19.6",
+    "y": "18.7"
+  },
+  "481": {
+    "zone": "coerthas_central_highlands",
+    "x": "21.5",
+    "y": "18.8"
+  },
+  "482": {
+    "zone": "coerthas_central_highlands",
+    "x": "17.5",
+    "y": "18.8"
+  },
+  "483": {
+    "zone": "coerthas_central_highlands",
+    "x": "11.6",
+    "y": "19.6"
+  },
+  "484": {
+    "zone": "coerthas_central_highlands",
+    "x": "14.3",
+    "y": "19.8"
+  },
+  "485": {
+    "zone": "coerthas_central_highlands",
+    "x": "6.4",
+    "y": "19.9"
+  },
+  "486": {
+    "zone": "coerthas_central_highlands",
+    "x": "24.6",
+    "y": "20.0"
+  },
+  "487": {
+    "zone": "coerthas_central_highlands",
+    "x": "16.8",
+    "y": "20.5"
+  },
+  "488": {
+    "zone": "coerthas_central_highlands",
+    "x": "27.1",
+    "y": "20.6"
+  },
+  "489": {
+    "zone": "coerthas_central_highlands",
+    "x": "8.3",
+    "y": "21.0"
+  },
+  "490": {
+    "zone": "coerthas_central_highlands",
+    "x": "24.1",
+    "y": "21.7"
+  },
+  "491": {
+    "zone": "coerthas_central_highlands",
+    "x": "6.3",
+    "y": "22.1"
+  },
+  "492": {
+    "zone": "coerthas_central_highlands",
+    "x": "27.4",
+    "y": "22.1"
+  },
+  "493": {
+    "zone": "coerthas_central_highlands",
+    "x": "34.8",
+    "y": "22.7"
+  },
+  "494": {
+    "zone": "coerthas_central_highlands",
+    "x": "35.8",
+    "y": "23.0"
+  },
+  "495": {
+    "zone": "coerthas_central_highlands",
+    "x": "32.8",
+    "y": "23.6"
+  },
+  "496": {
+    "zone": "coerthas_central_highlands",
+    "x": "24.6",
+    "y": "23.7"
+  },
+  "497": {
+    "zone": "coerthas_central_highlands",
+    "x": "13.4",
+    "y": "25.3"
+  },
+  "498": {
+    "zone": "coerthas_central_highlands",
+    "x": "14.9",
+    "y": "25.6"
+  },
+  "499": {
+    "zone": "coerthas_central_highlands",
+    "x": "28.1",
+    "y": "25.6"
+  },
+  "500": {
+    "zone": "coerthas_central_highlands",
+    "x": "25.6",
+    "y": "25.6"
+  },
+  "501": {
+    "zone": "coerthas_central_highlands",
+    "x": "23.4",
+    "y": "26.8"
+  },
+  "502": {
+    "zone": "coerthas_central_highlands",
+    "x": "9.0",
+    "y": "27.2"
+  },
+  "503": {
+    "zone": "coerthas_central_highlands",
+    "x": "11.0",
+    "y": "27.3"
+  },
+  "504": {
+    "zone": "coerthas_central_highlands",
+    "x": "15.8",
+    "y": "27.4"
+  },
+  "505": {
+    "zone": "coerthas_central_highlands",
+    "x": "29.3",
+    "y": "27.7"
+  },
+  "506": {
+    "zone": "coerthas_central_highlands",
+    "x": "12.6",
+    "y": "28.0"
+  },
+  "507": {
+    "zone": "coerthas_central_highlands",
+    "x": "21.4",
+    "y": "28.2"
+  },
+  "508": {
+    "zone": "coerthas_central_highlands",
+    "x": "6.6",
+    "y": "28.7"
+  },
+  "509": {
+    "zone": "coerthas_central_highlands",
+    "x": "15.5",
+    "y": "28.7"
+  },
+  "510": {
+    "zone": "coerthas_central_highlands",
+    "x": "11.0",
+    "y": "28.9"
+  },
+  "511": {
+    "zone": "coerthas_central_highlands",
+    "x": "19.8",
+    "y": "29.2"
+  },
+  "512": {
+    "zone": "coerthas_central_highlands",
+    "x": "17.7",
+    "y": "29.3"
+  },
+  "513": {
+    "zone": "coerthas_central_highlands",
+    "x": "30.3",
+    "y": "29.8"
+  },
+  "514": {
+    "zone": "coerthas_central_highlands",
+    "x": "30.7",
+    "y": "31.0"
+  },
+  "515": {
+    "zone": "mor_dhona",
+    "x": "23.9",
+    "y": "6.2"
+  },
+  "516": {
+    "zone": "mor_dhona",
+    "x": "22.3",
+    "y": "8.1"
+  },
+  "517": {
+    "zone": "mor_dhona",
+    "x": "13.2",
+    "y": "19.6"
+  },
+  "518": {
+    "zone": "mor_dhona",
+    "x": "29.1",
+    "y": "6.5"
+  },
+  "519": {
+    "zone": "mor_dhona",
+    "x": "30.6",
+    "y": "6.4"
+  },
+  "520": {
+    "zone": "mor_dhona",
+    "x": "32.3",
+    "y": "6.9"
+  },
+  "521": {
+    "zone": "mor_dhona",
+    "x": "19.1",
+    "y": "8.1"
+  },
+  "522": {
+    "zone": "mor_dhona",
+    "x": "29.1",
+    "y": "7.7"
+  },
+  "523": {
+    "zone": "mor_dhona",
+    "x": "26.8",
+    "y": "8.5"
+  },
+  "524": {
+    "zone": "mor_dhona",
+    "x": "27.1",
+    "y": "8.9"
+  },
+  "525": {
+    "zone": "mor_dhona",
+    "x": "32.5",
+    "y": "8.6"
+  },
+  "526": {
+    "zone": "mor_dhona",
+    "x": "14.0",
+    "y": "10.5"
+  },
+  "527": {
+    "zone": "mor_dhona",
+    "x": "16.0",
+    "y": "10.4"
+  },
+  "528": {
+    "zone": "mor_dhona",
+    "x": "23.2",
+    "y": "10.7"
+  },
+  "529": {
+    "zone": "mor_dhona",
+    "x": "24.9",
+    "y": "10.7"
+  },
+  "530": {
+    "zone": "mor_dhona",
+    "x": "27.4",
+    "y": "10.6"
+  },
+  "531": {
+    "zone": "mor_dhona",
+    "x": "32.3",
+    "y": "10.2"
+  },
+  "532": {
+    "zone": "mor_dhona",
+    "x": "11.9",
+    "y": "11.8"
+  },
+  "533": {
+    "zone": "mor_dhona",
+    "x": "15.7",
+    "y": "11.8"
+  },
+  "534": {
+    "zone": "mor_dhona",
+    "x": "31.4",
+    "y": "11.3"
+  },
+  "535": {
+    "zone": "mor_dhona",
+    "x": "13.6",
+    "y": "12.2"
+  },
+  "536": {
+    "zone": "mor_dhona",
+    "x": "23.4",
+    "y": "12.2"
+  },
+  "537": {
+    "zone": "mor_dhona",
+    "x": "25.2",
+    "y": "12.8"
+  },
+  "538": {
+    "zone": "mor_dhona",
+    "x": "26.8",
+    "y": "12.7"
+  },
+  "539": {
+    "zone": "mor_dhona",
+    "x": "33.6",
+    "y": "12.1"
+  },
+  "540": {
+    "zone": "mor_dhona",
+    "x": "9.8",
+    "y": "13.9"
+  },
+  "541": {
+    "zone": "mor_dhona",
+    "x": "12.7",
+    "y": "13.8"
+  },
+  "542": {
+    "zone": "mor_dhona",
+    "x": "14.2",
+    "y": "13.9"
+  },
+  "543": {
+    "zone": "mor_dhona",
+    "x": "28.3",
+    "y": "13.6"
+  },
+  "544": {
+    "zone": "mor_dhona",
+    "x": "28.4",
+    "y": "14.8"
+  },
+  "545": {
+    "zone": "mor_dhona",
+    "x": "32.4",
+    "y": "14.4"
+  },
+  "546": {
+    "zone": "mor_dhona",
+    "x": "10.6",
+    "y": "15.2"
+  },
+  "547": {
+    "zone": "mor_dhona",
+    "x": "12.6",
+    "y": "16.0"
+  },
+  "548": {
+    "zone": "mor_dhona",
+    "x": "16.4",
+    "y": "15.6"
+  },
+  "549": {
+    "zone": "mor_dhona",
+    "x": "30.1",
+    "y": "15.1"
+  },
+  "550": {
+    "zone": "mor_dhona",
+    "x": "12.2",
+    "y": "16.9"
+  },
+  "551": {
+    "zone": "mor_dhona",
+    "x": "16.8",
+    "y": "17.4"
+  },
+  "552": {
+    "zone": "outer_la_noscea",
+    "x": "26.7",
+    "y": "16.6"
+  },
+  "553": {
+    "zone": "outer_la_noscea",
+    "x": "19.1",
+    "y": "17.2"
+  },
+  "554": {
+    "zone": "outer_la_noscea",
+    "x": "15.0",
+    "y": "20.0"
+  },
+  "555": {
+    "zone": "outer_la_noscea",
+    "x": "27.0",
+    "y": "5.2"
+  },
+  "556": {
+    "zone": "outer_la_noscea",
+    "x": "21.5",
+    "y": "6.8"
+  },
+  "557": {
+    "zone": "outer_la_noscea",
+    "x": "22.4",
+    "y": "6.8"
+  },
+  "558": {
+    "zone": "outer_la_noscea",
+    "x": "27.4",
+    "y": "7.2"
+  },
+  "559": {
+    "zone": "outer_la_noscea",
+    "x": "24.5",
+    "y": "7.3"
+  },
+  "560": {
+    "zone": "outer_la_noscea",
+    "x": "21.7",
+    "y": "8.3"
+  },
+  "561": {
+    "zone": "outer_la_noscea",
+    "x": "23.6",
+    "y": "9.2"
+  },
+  "562": {
+    "zone": "outer_la_noscea",
+    "x": "21.8",
+    "y": "9.5"
+  },
+  "563": {
+    "zone": "outer_la_noscea",
+    "x": "21.9",
+    "y": "10.3"
+  },
+  "564": {
+    "zone": "outer_la_noscea",
+    "x": "15.6",
+    "y": "10.3"
+  },
+  "565": {
+    "zone": "outer_la_noscea",
+    "x": "15.4",
+    "y": "12.7"
+  },
+  "566": {
+    "zone": "outer_la_noscea",
+    "x": "23.0",
+    "y": "13.2"
+  },
+  "567": {
+    "zone": "outer_la_noscea",
+    "x": "14.1",
+    "y": "14.1"
+  },
+  "568": {
+    "zone": "outer_la_noscea",
+    "x": "21.3",
+    "y": "14.6"
+  },
+  "569": {
+    "zone": "outer_la_noscea",
+    "x": "15.2",
+    "y": "14.8"
+  },
+  "570": {
+    "zone": "outer_la_noscea",
+    "x": "19.0",
+    "y": "15.1"
+  },
+  "571": {
+    "zone": "outer_la_noscea",
+    "x": "22.9",
+    "y": "15.2"
+  },
+  "572": {
+    "zone": "outer_la_noscea",
+    "x": "24.6",
+    "y": "16.2"
+  },
+  "573": {
+    "zone": "outer_la_noscea",
+    "x": "13.5",
+    "y": "16.2"
+  },
+  "574": {
+    "zone": "outer_la_noscea",
+    "x": "23.0",
+    "y": "16.2"
+  },
+  "575": {
+    "zone": "outer_la_noscea",
+    "x": "14.7",
+    "y": "16.9"
+  },
+  "576": {
+    "zone": "outer_la_noscea",
+    "x": "16.4",
+    "y": "17.8"
+  },
+  "577": {
+    "zone": "outer_la_noscea",
+    "x": "15.1",
+    "y": "18.0"
+  },
+  "578": {
+    "zone": "coerthas_western_highlands",
+    "x": "31.7",
+    "y": "4.6"
+  },
+  "579": {
+    "zone": "coerthas_western_highlands",
+    "x": "5.6",
+    "y": "9.4"
+  },
+  "580": {
+    "zone": "coerthas_western_highlands",
+    "x": "32.1",
+    "y": "36.8"
+  },
+  "581": {
+    "zone": "coerthas_western_highlands",
+    "x": "19.5",
+    "y": "37.0"
+  },
+  "582": {
+    "zone": "coerthas_western_highlands",
+    "x": "31.9",
+    "y": "40.3"
+  },
+  "583": {
+    "zone": "coerthas_western_highlands",
+    "x": "28.0",
+    "y": "7.8"
+  },
+  "584": {
+    "zone": "coerthas_western_highlands",
+    "x": "35.7",
+    "y": "9.6"
+  },
+  "585": {
+    "zone": "coerthas_western_highlands",
+    "x": "26.1",
+    "y": "11.6"
+  },
+  "586": {
+    "zone": "coerthas_western_highlands",
+    "x": "15.1",
+    "y": "12.1"
+  },
+  "587": {
+    "zone": "coerthas_western_highlands",
+    "x": "6.6",
+    "y": "12.4"
+  },
+  "588": {
+    "zone": "coerthas_western_highlands",
+    "x": "36.3",
+    "y": "12.5"
+  },
+  "589": {
+    "zone": "coerthas_western_highlands",
+    "x": "29.4",
+    "y": "13.0"
+  },
+  "590": {
+    "zone": "coerthas_western_highlands",
+    "x": "18.0",
+    "y": "13.1"
+  },
+  "591": {
+    "zone": "coerthas_western_highlands",
+    "x": "10.0",
+    "y": "13.2"
+  },
+  "592": {
+    "zone": "coerthas_western_highlands",
+    "x": "27.5",
+    "y": "15.9"
+  },
+  "593": {
+    "zone": "coerthas_western_highlands",
+    "x": "11.6",
+    "y": "17.3"
+  },
+  "594": {
+    "zone": "coerthas_western_highlands",
+    "x": "32.5",
+    "y": "17.6"
+  },
+  "595": {
+    "zone": "coerthas_western_highlands",
+    "x": "21.9",
+    "y": "17.7"
+  },
+  "596": {
+    "zone": "coerthas_western_highlands",
+    "x": "18.1",
+    "y": "19.0"
+  },
+  "597": {
+    "zone": "coerthas_western_highlands",
+    "x": "22.1",
+    "y": "20.7"
+  },
+  "598": {
+    "zone": "coerthas_western_highlands",
+    "x": "34.1",
+    "y": "20.8"
+  },
+  "599": {
+    "zone": "coerthas_western_highlands",
+    "x": "28.1",
+    "y": "21.5"
+  },
+  "600": {
+    "zone": "coerthas_western_highlands",
+    "x": "33.8",
+    "y": "22.5"
+  },
+  "601": {
+    "zone": "coerthas_western_highlands",
+    "x": "17.3",
+    "y": "25.8"
+  },
+  "602": {
+    "zone": "coerthas_western_highlands",
+    "x": "30.0",
+    "y": "26.8"
+  },
+  "603": {
+    "zone": "coerthas_western_highlands",
+    "x": "23.5",
+    "y": "28.1"
+  },
+  "604": {
+    "zone": "coerthas_western_highlands",
+    "x": "16.7",
+    "y": "29.7"
+  },
+  "605": {
+    "zone": "coerthas_western_highlands",
+    "x": "18.7",
+    "y": "31.2"
+  },
+  "606": {
+    "zone": "coerthas_western_highlands",
+    "x": "25.0",
+    "y": "32.4"
+  },
+  "607": {
+    "zone": "the_dravanian_forelands",
+    "x": "8.4",
+    "y": "6.2"
+  },
+  "608": {
+    "zone": "the_dravanian_forelands",
+    "x": "16.5",
+    "y": "23.2"
+  },
+  "609": {
+    "zone": "the_dravanian_forelands",
+    "x": "33.2",
+    "y": "23.2"
+  },
+  "610": {
+    "zone": "the_dravanian_forelands",
+    "x": "40.0",
+    "y": "29.4"
+  },
+  "611": {
+    "zone": "the_dravanian_forelands",
+    "x": "6.4",
+    "y": "34.1"
+  },
+  "612": {
+    "zone": "the_dravanian_forelands",
+    "x": "31.5",
+    "y": "5.6"
+  },
+  "613": {
+    "zone": "the_dravanian_forelands",
+    "x": "26.4",
+    "y": "7.5"
+  },
+  "614": {
+    "zone": "the_dravanian_forelands",
+    "x": "33.9",
+    "y": "8.6"
+  },
+  "615": {
+    "zone": "the_dravanian_forelands",
+    "x": "12.6",
+    "y": "10.1"
+  },
+  "616": {
+    "zone": "the_dravanian_forelands",
+    "x": "16.9",
+    "y": "11.3"
+  },
+  "617": {
+    "zone": "the_dravanian_forelands",
+    "x": "34.8",
+    "y": "13.5"
+  },
+  "618": {
+    "zone": "the_dravanian_forelands",
+    "x": "13.6",
+    "y": "15.1"
+  },
+  "619": {
+    "zone": "the_dravanian_forelands",
+    "x": "32.5",
+    "y": "18.3"
+  },
+  "620": {
+    "zone": "the_dravanian_forelands",
+    "x": "21.4",
+    "y": "19.8"
+  },
+  "621": {
+    "zone": "the_dravanian_forelands",
+    "x": "27.6",
+    "y": "21.3"
+  },
+  "622": {
+    "zone": "the_dravanian_forelands",
+    "x": "28.9",
+    "y": "21.8"
+  },
+  "623": {
+    "zone": "the_dravanian_forelands",
+    "x": "25.7",
+    "y": "24.8"
+  },
+  "624": {
+    "zone": "the_dravanian_forelands",
+    "x": "36.0",
+    "y": "24.9"
+  },
+  "625": {
+    "zone": "the_dravanian_forelands",
+    "x": "38.7",
+    "y": "25.7"
+  },
+  "626": {
+    "zone": "the_dravanian_forelands",
+    "x": "12.3",
+    "y": "27.6"
+  },
+  "627": {
+    "zone": "the_dravanian_forelands",
+    "x": "37.2",
+    "y": "27.6"
+  },
+  "628": {
+    "zone": "the_dravanian_forelands",
+    "x": "34.7",
+    "y": "28.8"
+  },
+  "629": {
+    "zone": "the_dravanian_forelands",
+    "x": "20.0",
+    "y": "30.2"
+  },
+  "630": {
+    "zone": "the_dravanian_forelands",
+    "x": "27.8",
+    "y": "30.8"
+  },
+  "631": {
+    "zone": "the_dravanian_forelands",
+    "x": "14.3",
+    "y": "31.4"
+  },
+  "632": {
+    "zone": "the_dravanian_forelands",
+    "x": "24.9",
+    "y": "32.5"
+  },
+  "633": {
+    "zone": "the_dravanian_forelands",
+    "x": "21.1",
+    "y": "33.8"
+  },
+  "634": {
+    "zone": "the_dravanian_forelands",
+    "x": "10.3",
+    "y": "35.2"
+  },
+  "635": {
+    "zone": "the_dravanian_forelands",
+    "x": "8.5",
+    "y": "36.9"
+  },
+  "636": {
+    "zone": "the_dravanian_forelands",
+    "x": "27.4",
+    "y": "37.3"
+  },
+  "637": {
+    "zone": "the_dravanian_forelands",
+    "x": "17.9",
+    "y": "38.8"
+  },
+  "638": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "17.9",
+    "y": "9.9"
+  },
+  "639": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "11.7",
+    "y": "12.1"
+  },
+  "640": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "40.6",
+    "y": "26.3"
+  },
+  "641": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "37.9",
+    "y": "32.7"
+  },
+  "642": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "13.1",
+    "y": "16.4"
+  },
+  "643": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "26.7",
+    "y": "16.6"
+  },
+  "644": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "26.9",
+    "y": "20.1"
+  },
+  "645": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "31.9",
+    "y": "20.2"
+  },
+  "646": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "9.4",
+    "y": "21.4"
+  },
+  "647": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "15.1",
+    "y": "21.6"
+  },
+  "648": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "36.0",
+    "y": "21.9"
+  },
+  "649": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "5.4",
+    "y": "22.1"
+  },
+  "650": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "24.0",
+    "y": "23.5"
+  },
+  "651": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "34.0",
+    "y": "24.1"
+  },
+  "652": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "15.1",
+    "y": "25.5"
+  },
+  "653": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "26.9",
+    "y": "25.5"
+  },
+  "654": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "34.2",
+    "y": "26.9"
+  },
+  "655": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "8.6",
+    "y": "28.2"
+  },
+  "656": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "38.0",
+    "y": "28.4"
+  },
+  "657": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "12.6",
+    "y": "29.3"
+  },
+  "658": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "26.6",
+    "y": "29.4"
+  },
+  "659": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "15.5",
+    "y": "32.1"
+  },
+  "660": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "8.5",
+    "y": "34.0"
+  },
+  "661": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "14.5",
+    "y": "35.7"
+  },
+  "662": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "26.3",
+    "y": "36.9"
+  },
+  "663": {
+    "zone": "the_dravanian_hinterlands",
+    "x": "16.2",
+    "y": "37.8"
+  },
+  "664": {
+    "zone": "the_churning_mists",
+    "x": "10.9",
+    "y": "28.8"
+  },
+  "665": {
+    "zone": "the_churning_mists",
+    "x": "27.9",
+    "y": "34.3"
+  },
+  "666": {
+    "zone": "the_churning_mists",
+    "x": "26.3",
+    "y": "36.5"
+  },
+  "667": {
+    "zone": "the_churning_mists",
+    "x": "25.9",
+    "y": "7.9"
+  },
+  "668": {
+    "zone": "the_churning_mists",
+    "x": "9.5",
+    "y": "8.5"
+  },
+  "669": {
+    "zone": "the_churning_mists",
+    "x": "28.3",
+    "y": "10.6"
+  },
+  "670": {
+    "zone": "the_churning_mists",
+    "x": "7.4",
+    "y": "11.7"
+  },
+  "671": {
+    "zone": "the_churning_mists",
+    "x": "15.2",
+    "y": "14.5"
+  },
+  "672": {
+    "zone": "the_churning_mists",
+    "x": "7.9",
+    "y": "15.8"
+  },
+  "673": {
+    "zone": "the_churning_mists",
+    "x": "12.0",
+    "y": "20.3"
+  },
+  "674": {
+    "zone": "the_churning_mists",
+    "x": "6.9",
+    "y": "20.3"
+  },
+  "675": {
+    "zone": "the_churning_mists",
+    "x": "28.6",
+    "y": "20.3"
+  },
+  "676": {
+    "zone": "the_churning_mists",
+    "x": "24.9",
+    "y": "20.5"
+  },
+  "677": {
+    "zone": "the_churning_mists",
+    "x": "33.5",
+    "y": "20.9"
+  },
+  "678": {
+    "zone": "the_churning_mists",
+    "x": "14.0",
+    "y": "23.5"
+  },
+  "679": {
+    "zone": "the_churning_mists",
+    "x": "18.2",
+    "y": "24.4"
+  },
+  "680": {
+    "zone": "the_churning_mists",
+    "x": "37.2",
+    "y": "26.2"
+  },
+  "681": {
+    "zone": "the_churning_mists",
+    "x": "26.4",
+    "y": "27.6"
+  },
+  "682": {
+    "zone": "the_churning_mists",
+    "x": "16.9",
+    "y": "28.1"
+  },
+  "683": {
+    "zone": "the_churning_mists",
+    "x": "36.1",
+    "y": "29.1"
+  },
+  "684": {
+    "zone": "the_churning_mists",
+    "x": "15.8",
+    "y": "30.3"
+  },
+  "685": {
+    "zone": "the_churning_mists",
+    "x": "22.5",
+    "y": "31.1"
+  },
+  "686": {
+    "zone": "the_churning_mists",
+    "x": "32.0",
+    "y": "32.7"
+  },
+  "687": {
+    "zone": "the_churning_mists",
+    "x": "6.4",
+    "y": "35.7"
+  },
+  "688": {
+    "zone": "the_churning_mists",
+    "x": "10.0",
+    "y": "38.7"
+  },
+  "689": {
+    "zone": "the_sea_of_clouds",
+    "x": "5.0",
+    "y": "4.9"
+  },
+  "690": {
+    "zone": "the_sea_of_clouds",
+    "x": "10.3",
+    "y": "14.3"
+  },
+  "691": {
+    "zone": "the_sea_of_clouds",
+    "x": "4.1",
+    "y": "16.7"
+  },
+  "692": {
+    "zone": "the_sea_of_clouds",
+    "x": "6.0",
+    "y": "26.2"
+  },
+  "693": {
+    "zone": "the_sea_of_clouds",
+    "x": "7.6",
+    "y": "32.8"
+  },
+  "694": {
+    "zone": "the_sea_of_clouds",
+    "x": "10.3",
+    "y": "33.5"
+  },
+  "695": {
+    "zone": "the_sea_of_clouds",
+    "x": "9.9",
+    "y": "39.7"
+  },
+  "696": {
+    "zone": "the_sea_of_clouds",
+    "x": "29.4",
+    "y": "6.6"
+  },
+  "697": {
+    "zone": "the_sea_of_clouds",
+    "x": "15.5",
+    "y": "7.5"
+  },
+  "698": {
+    "zone": "the_sea_of_clouds",
+    "x": "21.8",
+    "y": "7.6"
+  },
+  "699": {
+    "zone": "the_sea_of_clouds",
+    "x": "7.5",
+    "y": "8.3"
+  },
+  "700": {
+    "zone": "the_sea_of_clouds",
+    "x": "37.0",
+    "y": "8.6"
+  },
+  "701": {
+    "zone": "the_sea_of_clouds",
+    "x": "19.3",
+    "y": "9.5"
+  },
+  "702": {
+    "zone": "the_sea_of_clouds",
+    "x": "23.3",
+    "y": "10.0"
+  },
+  "703": {
+    "zone": "the_sea_of_clouds",
+    "x": "25.1",
+    "y": "13.1"
+  },
+  "704": {
+    "zone": "the_sea_of_clouds",
+    "x": "15.4",
+    "y": "14.6"
+  },
+  "705": {
+    "zone": "the_sea_of_clouds",
+    "x": "37.5",
+    "y": "14.7"
+  },
+  "706": {
+    "zone": "the_sea_of_clouds",
+    "x": "21.6",
+    "y": "16.0"
+  },
+  "707": {
+    "zone": "the_sea_of_clouds",
+    "x": "9.0",
+    "y": "16.7"
+  },
+  "708": {
+    "zone": "the_sea_of_clouds",
+    "x": "31.5",
+    "y": "19.1"
+  },
+  "709": {
+    "zone": "the_sea_of_clouds",
+    "x": "6.5",
+    "y": "19.3"
+  },
+  "710": {
+    "zone": "the_sea_of_clouds",
+    "x": "36.6",
+    "y": "21.1"
+  },
+  "711": {
+    "zone": "the_sea_of_clouds",
+    "x": "20.9",
+    "y": "21.5"
+  },
+  "712": {
+    "zone": "the_sea_of_clouds",
+    "x": "14.6",
+    "y": "23.5"
+  },
+  "713": {
+    "zone": "the_sea_of_clouds",
+    "x": "24.5",
+    "y": "25.3"
+  },
+  "714": {
+    "zone": "the_sea_of_clouds",
+    "x": "26.2",
+    "y": "29.1"
+  },
+  "715": {
+    "zone": "the_sea_of_clouds",
+    "x": "13.8",
+    "y": "29.2"
+  },
+  "716": {
+    "zone": "the_sea_of_clouds",
+    "x": "17.9",
+    "y": "29.9"
+  },
+  "717": {
+    "zone": "the_sea_of_clouds",
+    "x": "34.0",
+    "y": "31.6"
+  },
+  "718": {
+    "zone": "the_sea_of_clouds",
+    "x": "18.3",
+    "y": "31.7"
+  },
+  "719": {
+    "zone": "the_sea_of_clouds",
+    "x": "26.6",
+    "y": "33.7"
+  },
+  "720": {
+    "zone": "the_sea_of_clouds",
+    "x": "31.7",
+    "y": "36.2"
+  },
+  "721": {
+    "zone": "the_sea_of_clouds",
+    "x": "36.2",
+    "y": "38.6"
+  },
+  "722": {
+    "zone": "azys_lla",
+    "x": "5.3",
+    "y": "9.6"
+  },
+  "723": {
+    "zone": "azys_lla",
+    "x": "8.1",
+    "y": "10.7"
+  },
+  "724": {
+    "zone": "azys_lla",
+    "x": "32.7",
+    "y": "5.7"
+  },
+  "725": {
+    "zone": "azys_lla",
+    "x": "28.0",
+    "y": "5.9"
+  },
+  "726": {
+    "zone": "azys_lla",
+    "x": "37.8",
+    "y": "7.1"
+  },
+  "727": {
+    "zone": "azys_lla",
+    "x": "17.4",
+    "y": "8.5"
+  },
+  "728": {
+    "zone": "azys_lla",
+    "x": "27.7",
+    "y": "11.2"
+  },
+  "729": {
+    "zone": "azys_lla",
+    "x": "33.8",
+    "y": "12.9"
+  },
+  "730": {
+    "zone": "azys_lla",
+    "x": "18.5",
+    "y": "13.2"
+  },
+  "731": {
+    "zone": "azys_lla",
+    "x": "27.4",
+    "y": "15.8"
+  },
+  "732": {
+    "zone": "azys_lla",
+    "x": "13.9",
+    "y": "16.9"
+  },
+  "733": {
+    "zone": "azys_lla",
+    "x": "38.9",
+    "y": "18.4"
+  },
+  "734": {
+    "zone": "azys_lla",
+    "x": "6.2",
+    "y": "20.1"
+  },
+  "735": {
+    "zone": "azys_lla",
+    "x": "9.5",
+    "y": "26.5"
+  },
+  "736": {
+    "zone": "azys_lla",
+    "x": "34.4",
+    "y": "26.6"
+  },
+  "737": {
+    "zone": "azys_lla",
+    "x": "39.0",
+    "y": "27.6"
+  },
+  "738": {
+    "zone": "azys_lla",
+    "x": "29.9",
+    "y": "28.8"
+  },
+  "739": {
+    "zone": "azys_lla",
+    "x": "16.1",
+    "y": "29.4"
+  },
+  "740": {
+    "zone": "azys_lla",
+    "x": "11.2",
+    "y": "30.4"
+  },
+  "741": {
+    "zone": "azys_lla",
+    "x": "35.9",
+    "y": "30.8"
+  },
+  "742": {
+    "zone": "azys_lla",
+    "x": "8.2",
+    "y": "34.0"
+  },
+  "743": {
+    "zone": "azys_lla",
+    "x": "36.3",
+    "y": "34.2"
+  },
+  "744": {
+    "zone": "azys_lla",
+    "x": "29.7",
+    "y": "35.1"
+  },
+  "745": {
+    "zone": "azys_lla",
+    "x": "36.4",
+    "y": "37.2"
+  },
+  "746": {
+    "zone": "azys_lla",
+    "x": "12.8",
+    "y": "38.3"
+  },
+  "747": {
+    "zone": "the_fringes",
+    "x": "32.2",
+    "y": "9.9"
+  },
+  "748": {
+    "zone": "the_fringes",
+    "x": "7.6",
+    "y": "10.6"
+  },
+  "749": {
+    "zone": "the_fringes",
+    "x": "8.9",
+    "y": "11.3"
+  },
+  "750": {
+    "zone": "the_fringes",
+    "x": "29.8",
+    "y": "26.4"
+  },
+  "751": {
+    "zone": "the_fringes",
+    "x": "38.7",
+    "y": "28.9"
+  },
+  "752": {
+    "zone": "the_fringes",
+    "x": "18.3",
+    "y": "8.4"
+  },
+  "753": {
+    "zone": "the_fringes",
+    "x": "21.2",
+    "y": "10.5"
+  },
+  "754": {
+    "zone": "the_fringes",
+    "x": "25.3",
+    "y": "11.8"
+  },
+  "755": {
+    "zone": "the_fringes",
+    "x": "14.4",
+    "y": "12.4"
+  },
+  "756": {
+    "zone": "the_fringes",
+    "x": "17.7",
+    "y": "12.7"
+  },
+  "757": {
+    "zone": "the_fringes",
+    "x": "10.4",
+    "y": "14.5"
+  },
+  "758": {
+    "zone": "the_fringes",
+    "x": "34.6",
+    "y": "17.5"
+  },
+  "759": {
+    "zone": "the_fringes",
+    "x": "12.3",
+    "y": "18.0"
+  },
+  "760": {
+    "zone": "the_fringes",
+    "x": "24.1",
+    "y": "18.2"
+  },
+  "761": {
+    "zone": "the_fringes",
+    "x": "33.8",
+    "y": "20.9"
+  },
+  "762": {
+    "zone": "the_fringes",
+    "x": "17.5",
+    "y": "21.7"
+  },
+  "763": {
+    "zone": "the_fringes",
+    "x": "27.7",
+    "y": "23.5"
+  },
+  "764": {
+    "zone": "the_fringes",
+    "x": "16.7",
+    "y": "24.3"
+  },
+  "765": {
+    "zone": "the_fringes",
+    "x": "8.7",
+    "y": "25.2"
+  },
+  "766": {
+    "zone": "the_fringes",
+    "x": "15.4",
+    "y": "26.3"
+  },
+  "767": {
+    "zone": "the_fringes",
+    "x": "25.2",
+    "y": "28.4"
+  },
+  "768": {
+    "zone": "the_fringes",
+    "x": "8.3",
+    "y": "30.5"
+  },
+  "769": {
+    "zone": "the_fringes",
+    "x": "28.9",
+    "y": "30.8"
+  },
+  "770": {
+    "zone": "the_fringes",
+    "x": "25.8",
+    "y": "31.8"
+  },
+  "771": {
+    "zone": "the_fringes",
+    "x": "33.3",
+    "y": "33.4"
+  },
+  "772": {
+    "zone": "the_ruby_sea",
+    "x": "7.0",
+    "y": "4.5"
+  },
+  "773": {
+    "zone": "the_ruby_sea",
+    "x": "23.2",
+    "y": "9.8"
+  },
+  "774": {
+    "zone": "the_ruby_sea",
+    "x": "24.5",
+    "y": "11.4"
+  },
+  "775": {
+    "zone": "the_ruby_sea",
+    "x": "28.7",
+    "y": "16.2"
+  },
+  "776": {
+    "zone": "the_ruby_sea",
+    "x": "4.7",
+    "y": "16.3"
+  },
+  "777": {
+    "zone": "the_ruby_sea",
+    "x": "32.4",
+    "y": "38.2"
+  },
+  "778": {
+    "zone": "the_ruby_sea",
+    "x": "38.7",
+    "y": "38.6"
+  },
+  "779": {
+    "zone": "the_ruby_sea",
+    "x": "7.5",
+    "y": "5.9"
+  },
+  "780": {
+    "zone": "the_ruby_sea",
+    "x": "26.0",
+    "y": "7.0"
+  },
+  "781": {
+    "zone": "the_ruby_sea",
+    "x": "18.9",
+    "y": "8.6"
+  },
+  "782": {
+    "zone": "the_ruby_sea",
+    "x": "16.5",
+    "y": "10.6"
+  },
+  "783": {
+    "zone": "the_ruby_sea",
+    "x": "14.5",
+    "y": "13.9"
+  },
+  "784": {
+    "zone": "the_ruby_sea",
+    "x": "36.5",
+    "y": "18.0"
+  },
+  "785": {
+    "zone": "the_ruby_sea",
+    "x": "35.0",
+    "y": "21.1"
+  },
+  "786": {
+    "zone": "the_ruby_sea",
+    "x": "5.0",
+    "y": "22.9"
+  },
+  "787": {
+    "zone": "the_ruby_sea",
+    "x": "32.0",
+    "y": "24.3"
+  },
+  "788": {
+    "zone": "the_ruby_sea",
+    "x": "25.3",
+    "y": "26.2"
+  },
+  "789": {
+    "zone": "the_ruby_sea",
+    "x": "6.9",
+    "y": "29.8"
+  },
+  "790": {
+    "zone": "the_ruby_sea",
+    "x": "27.2",
+    "y": "31.6"
+  },
+  "791": {
+    "zone": "the_ruby_sea",
+    "x": "23.9",
+    "y": "33.2"
+  },
+  "792": {
+    "zone": "the_ruby_sea",
+    "x": "31.0",
+    "y": "38.7"
+  },
+  "793": {
+    "zone": "yanxia",
+    "x": "31.6",
+    "y": "4.4"
+  },
+  "794": {
+    "zone": "yanxia",
+    "x": "38.0",
+    "y": "13.2"
+  },
+  "795": {
+    "zone": "yanxia",
+    "x": "26.4",
+    "y": "13.5"
+  },
+  "796": {
+    "zone": "yanxia",
+    "x": "30.1",
+    "y": "19.7"
+  },
+  "797": {
+    "zone": "yanxia",
+    "x": "11.9",
+    "y": "32.6"
+  },
+  "798": {
+    "zone": "yanxia",
+    "x": "21.6",
+    "y": "9.4"
+  },
+  "799": {
+    "zone": "yanxia",
+    "x": "27.1",
+    "y": "10.4"
+  },
+  "800": {
+    "zone": "yanxia",
+    "x": "18.3",
+    "y": "10.5"
+  },
+  "801": {
+    "zone": "yanxia",
+    "x": "28.9",
+    "y": "11.4"
+  },
+  "802": {
+    "zone": "yanxia",
+    "x": "23.6",
+    "y": "11.4"
+  },
+  "803": {
+    "zone": "yanxia",
+    "x": "16.6",
+    "y": "11.7"
+  },
+  "804": {
+    "zone": "yanxia",
+    "x": "16.9",
+    "y": "13.8"
+  },
+  "805": {
+    "zone": "yanxia",
+    "x": "18.3",
+    "y": "16.1"
+  },
+  "806": {
+    "zone": "yanxia",
+    "x": "11.4",
+    "y": "17.7"
+  },
+  "807": {
+    "zone": "yanxia",
+    "x": "32.4",
+    "y": "18.5"
+  },
+  "808": {
+    "zone": "yanxia",
+    "x": "24.6",
+    "y": "21.7"
+  },
+  "809": {
+    "zone": "yanxia",
+    "x": "34.2",
+    "y": "26.6"
+  },
+  "810": {
+    "zone": "yanxia",
+    "x": "23.6",
+    "y": "27.2"
+  },
+  "811": {
+    "zone": "yanxia",
+    "x": "12.3",
+    "y": "30.5"
+  },
+  "812": {
+    "zone": "yanxia",
+    "x": "24.5",
+    "y": "33.6"
+  },
+  "813": {
+    "zone": "yanxia",
+    "x": "17.6",
+    "y": "34.3"
+  },
+  "814": {
+    "zone": "yanxia",
+    "x": "29.8",
+    "y": "35.3"
+  },
+  "815": {
+    "zone": "the_peaks",
+    "x": "7.3",
+    "y": "5.2"
+  },
+  "816": {
+    "zone": "the_peaks",
+    "x": "23.8",
+    "y": "6.5"
+  },
+  "817": {
+    "zone": "the_peaks",
+    "x": "4.5",
+    "y": "26.3"
+  },
+  "818": {
+    "zone": "the_peaks",
+    "x": "33.5",
+    "y": "29.9"
+  },
+  "819": {
+    "zone": "the_peaks",
+    "x": "16.1",
+    "y": "36.5"
+  },
+  "820": {
+    "zone": "the_peaks",
+    "x": "26.9",
+    "y": "7.9"
+  },
+  "821": {
+    "zone": "the_peaks",
+    "x": "11.2",
+    "y": "8.2"
+  },
+  "822": {
+    "zone": "the_peaks",
+    "x": "32.0",
+    "y": "8.3"
+  },
+  "823": {
+    "zone": "the_peaks",
+    "x": "26.2",
+    "y": "12.0"
+  },
+  "824": {
+    "zone": "the_peaks",
+    "x": "8.7",
+    "y": "12.3"
+  },
+  "825": {
+    "zone": "the_peaks",
+    "x": "36.3",
+    "y": "12.5"
+  },
+  "826": {
+    "zone": "the_peaks",
+    "x": "5.6",
+    "y": "14.8"
+  },
+  "827": {
+    "zone": "the_peaks",
+    "x": "23.3",
+    "y": "14.9"
+  },
+  "828": {
+    "zone": "the_peaks",
+    "x": "25.3",
+    "y": "20.1"
+  },
+  "829": {
+    "zone": "the_peaks",
+    "x": "16.7",
+    "y": "23.1"
+  },
+  "830": {
+    "zone": "the_peaks",
+    "x": "23.7",
+    "y": "24.2"
+  },
+  "831": {
+    "zone": "the_peaks",
+    "x": "7.8",
+    "y": "25.8"
+  },
+  "832": {
+    "zone": "the_peaks",
+    "x": "18.1",
+    "y": "26.7"
+  },
+  "833": {
+    "zone": "the_peaks",
+    "x": "12.6",
+    "y": "28.3"
+  },
+  "834": {
+    "zone": "the_peaks",
+    "x": "26.6",
+    "y": "29.8"
+  },
+  "835": {
+    "zone": "the_peaks",
+    "x": "11.7",
+    "y": "32.9"
+  },
+  "836": {
+    "zone": "the_peaks",
+    "x": "5.8",
+    "y": "34.8"
+  },
+  "837": {
+    "zone": "the_peaks",
+    "x": "23.6",
+    "y": "36.6"
+  },
+  "838": {
+    "zone": "the_lochs",
+    "x": "8.4",
+    "y": "21.2"
+  },
+  "839": {
+    "zone": "the_lochs",
+    "x": "5.4",
+    "y": "21.2"
+  },
+  "840": {
+    "zone": "the_lochs",
+    "x": "33.8",
+    "y": "34.6"
+  },
+  "841": {
+    "zone": "the_lochs",
+    "x": "18.3",
+    "y": "7.5"
+  },
+  "842": {
+    "zone": "the_lochs",
+    "x": "28.9",
+    "y": "7.9"
+  },
+  "843": {
+    "zone": "the_lochs",
+    "x": "6.4",
+    "y": "8.2"
+  },
+  "844": {
+    "zone": "the_lochs",
+    "x": "29.0",
+    "y": "9.9"
+  },
+  "845": {
+    "zone": "the_lochs",
+    "x": "22.5",
+    "y": "10.3"
+  },
+  "846": {
+    "zone": "the_lochs",
+    "x": "35.0",
+    "y": "11.2"
+  },
+  "847": {
+    "zone": "the_lochs",
+    "x": "7.7",
+    "y": "14.1"
+  },
+  "848": {
+    "zone": "the_lochs",
+    "x": "4.6",
+    "y": "15.8"
+  },
+  "849": {
+    "zone": "the_lochs",
+    "x": "25.0",
+    "y": "16.5"
+  },
+  "850": {
+    "zone": "the_lochs",
+    "x": "13.9",
+    "y": "20.6"
+  },
+  "851": {
+    "zone": "the_lochs",
+    "x": "16.1",
+    "y": "22.0"
+  },
+  "852": {
+    "zone": "the_lochs",
+    "x": "18.8",
+    "y": "25.7"
+  },
+  "853": {
+    "zone": "the_lochs",
+    "x": "23.4",
+    "y": "25.9"
+  },
+  "854": {
+    "zone": "the_lochs",
+    "x": "7.4",
+    "y": "26.3"
+  },
+  "855": {
+    "zone": "the_lochs",
+    "x": "4.6",
+    "y": "29.3"
+  },
+  "856": {
+    "zone": "the_lochs",
+    "x": "6.9",
+    "y": "31.1"
+  },
+  "857": {
+    "zone": "the_lochs",
+    "x": "19.0",
+    "y": "31.8"
+  },
+  "858": {
+    "zone": "the_lochs",
+    "x": "24.5",
+    "y": "32.8"
+  },
+  "859": {
+    "zone": "the_lochs",
+    "x": "10.4",
+    "y": "33.7"
+  },
+  "860": {
+    "zone": "the_lochs",
+    "x": "3.1",
+    "y": "35.0"
+  },
+  "861": {
+    "zone": "the_lochs",
+    "x": "26.4",
+    "y": "34.5"
+  },
+  "862": {
+    "zone": "the_lochs",
+    "x": "30.1",
+    "y": "36.4"
+  },
+  "863": {
+    "zone": "the_azim_steppe",
+    "x": "23.1",
+    "y": "22.2"
+  },
+  "864": {
+    "zone": "the_azim_steppe",
+    "x": "6.4",
+    "y": "23.8"
+  },
+  "865": {
+    "zone": "the_azim_steppe",
+    "x": "32.6",
+    "y": "28.3"
+  },
+  "866": {
+    "zone": "the_azim_steppe",
+    "x": "32.4",
+    "y": "35.7"
+  },
+  "867": {
+    "zone": "the_azim_steppe",
+    "x": "18.2",
+    "y": "38.6"
+  },
+  "868": {
+    "zone": "the_azim_steppe",
+    "x": "27.4",
+    "y": "9.0"
+  },
+  "869": {
+    "zone": "the_azim_steppe",
+    "x": "19.3",
+    "y": "10.2"
+  },
+  "870": {
+    "zone": "the_azim_steppe",
+    "x": "13.5",
+    "y": "10.4"
+  },
+  "871": {
+    "zone": "the_azim_steppe",
+    "x": "34.6",
+    "y": "15.0"
+  },
+  "872": {
+    "zone": "the_azim_steppe",
+    "x": "22.3",
+    "y": "16.0"
+  },
+  "873": {
+    "zone": "the_azim_steppe",
+    "x": "12.5",
+    "y": "17.3"
+  },
+  "874": {
+    "zone": "the_azim_steppe",
+    "x": "27.9",
+    "y": "18.8"
+  },
+  "875": {
+    "zone": "the_azim_steppe",
+    "x": "17.4",
+    "y": "18.9"
+  },
+  "876": {
+    "zone": "the_azim_steppe",
+    "x": "9.6",
+    "y": "22.3"
+  },
+  "877": {
+    "zone": "the_azim_steppe",
+    "x": "15.0",
+    "y": "25.5"
+  },
+  "878": {
+    "zone": "the_azim_steppe",
+    "x": "27.9",
+    "y": "25.7"
+  },
+  "879": {
+    "zone": "the_azim_steppe",
+    "x": "9.7",
+    "y": "25.9"
+  },
+  "880": {
+    "zone": "the_azim_steppe",
+    "x": "11.3",
+    "y": "28.3"
+  },
+  "881": {
+    "zone": "the_azim_steppe",
+    "x": "24.2",
+    "y": "30.3"
+  },
+  "882": {
+    "zone": "the_azim_steppe",
+    "x": "15.6",
+    "y": "30.3"
+  },
+  "883": {
+    "zone": "the_azim_steppe",
+    "x": "21.8",
+    "y": "34.2"
+  },
+  "884": {
+    "zone": "the_azim_steppe",
+    "x": "26.7",
+    "y": "34.3"
+  },
+  "885": {
+    "zone": "the_azim_steppe",
+    "x": "17.4",
+    "y": "34.4"
+  },
+  "886": {
+    "zone": "lakeland",
+    "x": "15.0",
+    "y": "4.8"
+  },
+  "887": {
+    "zone": "lakeland",
+    "x": "38.4",
+    "y": "15.7"
+  },
+  "888": {
+    "zone": "lakeland",
+    "x": "6.8",
+    "y": "16.9"
+  },
+  "889": {
+    "zone": "lakeland",
+    "x": "36.6",
+    "y": "20.9"
+  },
+  "890": {
+    "zone": "lakeland",
+    "x": "38.2",
+    "y": "29.6"
+  },
+  "891": {
+    "zone": "lakeland",
+    "x": "32.0",
+    "y": "38.3"
+  },
+  "892": {
+    "zone": "lakeland",
+    "x": "19.8",
+    "y": "9.6"
+  },
+  "893": {
+    "zone": "lakeland",
+    "x": "12.4",
+    "y": "10.5"
+  },
+  "894": {
+    "zone": "lakeland",
+    "x": "33.0",
+    "y": "12.0"
+  },
+  "895": {
+    "zone": "lakeland",
+    "x": "36.7",
+    "y": "12.3"
+  },
+  "896": {
+    "zone": "lakeland",
+    "x": "23.1",
+    "y": "12.3"
+  },
+  "897": {
+    "zone": "lakeland",
+    "x": "11.8",
+    "y": "12.8"
+  },
+  "898": {
+    "zone": "lakeland",
+    "x": "27.6",
+    "y": "15.5"
+  },
+  "899": {
+    "zone": "lakeland",
+    "x": "35.4",
+    "y": "16.0"
+  },
+  "900": {
+    "zone": "lakeland",
+    "x": "11.6",
+    "y": "17.2"
+  },
+  "901": {
+    "zone": "lakeland",
+    "x": "29.5",
+    "y": "19.1"
+  },
+  "902": {
+    "zone": "lakeland",
+    "x": "23.3",
+    "y": "22.1"
+  },
+  "903": {
+    "zone": "lakeland",
+    "x": "30.9",
+    "y": "22.2"
+  },
+  "904": {
+    "zone": "lakeland",
+    "x": "8.0",
+    "y": "22.9"
+  },
+  "905": {
+    "zone": "lakeland",
+    "x": "18.5",
+    "y": "23.0"
+  },
+  "906": {
+    "zone": "lakeland",
+    "x": "25.6",
+    "y": "23.8"
+  },
+  "907": {
+    "zone": "lakeland",
+    "x": "14.0",
+    "y": "24.7"
+  },
+  "908": {
+    "zone": "lakeland",
+    "x": "11.1",
+    "y": "24.9"
+  },
+  "909": {
+    "zone": "lakeland",
+    "x": "35.9",
+    "y": "26.8"
+  },
+  "910": {
+    "zone": "lakeland",
+    "x": "23.1",
+    "y": "29.8"
+  },
+  "911": {
+    "zone": "lakeland",
+    "x": "27.7",
+    "y": "30.5"
+  },
+  "912": {
+    "zone": "lakeland",
+    "x": "35.3",
+    "y": "32.1"
+  },
+  "913": {
+    "zone": "lakeland",
+    "x": "29.9",
+    "y": "36.1"
+  },
+  "914": {
+    "zone": "lakeland",
+    "x": "26.9",
+    "y": "37.5"
+  },
+  "915": {
+    "zone": "kholusia",
+    "x": "13.0",
+    "y": "9.0"
+  },
+  "916": {
+    "zone": "kholusia",
+    "x": "34.9",
+    "y": "27.3"
+  },
+  "917": {
+    "zone": "kholusia",
+    "x": "37.8",
+    "y": "27.3"
+  },
+  "918": {
+    "zone": "kholusia",
+    "x": "16.6",
+    "y": "29.2"
+  },
+  "919": {
+    "zone": "kholusia",
+    "x": "11.5",
+    "y": "33.7"
+  },
+  "920": {
+    "zone": "kholusia",
+    "x": "24.9",
+    "y": "38.1"
+  },
+  "921": {
+    "zone": "kholusia",
+    "x": "16.8",
+    "y": "6.9"
+  },
+  "922": {
+    "zone": "kholusia",
+    "x": "34.3",
+    "y": "10.5"
+  },
+  "923": {
+    "zone": "kholusia",
+    "x": "19.7",
+    "y": "10.6"
+  },
+  "924": {
+    "zone": "kholusia",
+    "x": "25.0",
+    "y": "11.4"
+  },
+  "925": {
+    "zone": "kholusia",
+    "x": "22.0",
+    "y": "14.1"
+  },
+  "926": {
+    "zone": "kholusia",
+    "x": "12.2",
+    "y": "15.1"
+  },
+  "927": {
+    "zone": "kholusia",
+    "x": "24.0",
+    "y": "15.3"
+  },
+  "928": {
+    "zone": "kholusia",
+    "x": "15.0",
+    "y": "15.8"
+  },
+  "929": {
+    "zone": "kholusia",
+    "x": "22.8",
+    "y": "17.5"
+  },
+  "930": {
+    "zone": "kholusia",
+    "x": "11.6",
+    "y": "18.6"
+  },
+  "931": {
+    "zone": "kholusia",
+    "x": "26.6",
+    "y": "19.2"
+  },
+  "932": {
+    "zone": "kholusia",
+    "x": "31.2",
+    "y": "19.6"
+  },
+  "933": {
+    "zone": "kholusia",
+    "x": "33.5",
+    "y": "21.4"
+  },
+  "934": {
+    "zone": "kholusia",
+    "x": "21.3",
+    "y": "22.9"
+  },
+  "935": {
+    "zone": "kholusia",
+    "x": "26.8",
+    "y": "24.2"
+  },
+  "936": {
+    "zone": "kholusia",
+    "x": "15.1",
+    "y": "24.2"
+  },
+  "937": {
+    "zone": "kholusia",
+    "x": "34.5",
+    "y": "24.5"
+  },
+  "938": {
+    "zone": "kholusia",
+    "x": "9.4",
+    "y": "25.4"
+  },
+  "939": {
+    "zone": "kholusia",
+    "x": "8.8",
+    "y": "28.9"
+  },
+  "940": {
+    "zone": "kholusia",
+    "x": "29.9",
+    "y": "29.8"
+  },
+  "941": {
+    "zone": "kholusia",
+    "x": "24.5",
+    "y": "30.2"
+  },
+  "942": {
+    "zone": "kholusia",
+    "x": "21.0",
+    "y": "31.1"
+  },
+  "943": {
+    "zone": "kholusia",
+    "x": "33.8",
+    "y": "32.4"
+  },
+  "944": {
+    "zone": "amh_araeng",
+    "x": "8.5",
+    "y": "7.5"
+  },
+  "945": {
+    "zone": "amh_araeng",
+    "x": "35.1",
+    "y": "8.3"
+  },
+  "946": {
+    "zone": "amh_araeng",
+    "x": "11.8",
+    "y": "16.6"
+  },
+  "947": {
+    "zone": "amh_araeng",
+    "x": "26.4",
+    "y": "17.1"
+  },
+  "948": {
+    "zone": "amh_araeng",
+    "x": "11.2",
+    "y": "17.2"
+  },
+  "949": {
+    "zone": "amh_araeng",
+    "x": "17.9",
+    "y": "25.8"
+  },
+  "950": {
+    "zone": "amh_araeng",
+    "x": "29.5",
+    "y": "27.7"
+  },
+  "951": {
+    "zone": "amh_araeng",
+    "x": "30.4",
+    "y": "9.8"
+  },
+  "952": {
+    "zone": "amh_araeng",
+    "x": "22.7",
+    "y": "10.0"
+  },
+  "953": {
+    "zone": "amh_araeng",
+    "x": "16.7",
+    "y": "10.1"
+  },
+  "954": {
+    "zone": "amh_araeng",
+    "x": "10.3",
+    "y": "11.7"
+  },
+  "955": {
+    "zone": "amh_araeng",
+    "x": "13.6",
+    "y": "11.8"
+  },
+  "956": {
+    "zone": "amh_araeng",
+    "x": "28.6",
+    "y": "12.5"
+  },
+  "957": {
+    "zone": "amh_araeng",
+    "x": "30.8",
+    "y": "13.8"
+  },
+  "958": {
+    "zone": "amh_araeng",
+    "x": "19.2",
+    "y": "16.1"
+  },
+  "959": {
+    "zone": "amh_araeng",
+    "x": "11.6",
+    "y": "19.4"
+  },
+  "960": {
+    "zone": "amh_araeng",
+    "x": "28.8",
+    "y": "20.4"
+  },
+  "961": {
+    "zone": "amh_araeng",
+    "x": "33.5",
+    "y": "21.6"
+  },
+  "962": {
+    "zone": "amh_araeng",
+    "x": "16.5",
+    "y": "24.1"
+  },
+  "963": {
+    "zone": "amh_araeng",
+    "x": "19.2",
+    "y": "24.7"
+  },
+  "964": {
+    "zone": "amh_araeng",
+    "x": "30.1",
+    "y": "24.7"
+  },
+  "965": {
+    "zone": "amh_araeng",
+    "x": "28.6",
+    "y": "26.1"
+  },
+  "966": {
+    "zone": "amh_araeng",
+    "x": "19.7",
+    "y": "29.0"
+  },
+  "967": {
+    "zone": "amh_araeng",
+    "x": "23.3",
+    "y": "29.8"
+  },
+  "968": {
+    "zone": "amh_araeng",
+    "x": "14.1",
+    "y": "31.9"
+  },
+  "969": {
+    "zone": "amh_araeng",
+    "x": "17.0",
+    "y": "31.7"
+  },
+  "970": {
+    "zone": "amh_araeng",
+    "x": "32.8",
+    "y": "33.9"
+  },
+  "971": {
+    "zone": "amh_araeng",
+    "x": "30.6",
+    "y": "35.1"
+  },
+  "972": {
+    "zone": "amh_araeng",
+    "x": "27.5",
+    "y": "35.2"
+  },
+  "973": {
+    "zone": "amh_araeng",
+    "x": "20.0",
+    "y": "36.4"
+  },
+  "974": {
+    "zone": "il_mheg",
+    "x": "20.0",
+    "y": "4.3"
+  },
+  "975": {
+    "zone": "il_mheg",
+    "x": "29.1",
+    "y": "7.7"
+  },
+  "976": {
+    "zone": "il_mheg",
+    "x": "14.6",
+    "y": "31.8"
+  },
+  "977": {
+    "zone": "il_mheg",
+    "x": "7.6",
+    "y": "38.2"
+  },
+  "978": {
+    "zone": "il_mheg",
+    "x": "29.2",
+    "y": "5.3"
+  },
+  "979": {
+    "zone": "il_mheg",
+    "x": "25.5",
+    "y": "6.8"
+  },
+  "980": {
+    "zone": "il_mheg",
+    "x": "34.3",
+    "y": "7.3"
+  },
+  "981": {
+    "zone": "il_mheg",
+    "x": "20.0",
+    "y": "8.5"
+  },
+  "982": {
+    "zone": "il_mheg",
+    "x": "32.1",
+    "y": "11.2"
+  },
+  "983": {
+    "zone": "il_mheg",
+    "x": "31.5",
+    "y": "13.7"
+  },
+  "984": {
+    "zone": "il_mheg",
+    "x": "11.1",
+    "y": "15.8"
+  },
+  "985": {
+    "zone": "il_mheg",
+    "x": "27.2",
+    "y": "19.0"
+  },
+  "986": {
+    "zone": "il_mheg",
+    "x": "10.5",
+    "y": "20.2"
+  },
+  "987": {
+    "zone": "il_mheg",
+    "x": "25.0",
+    "y": "22.1"
+  },
+  "988": {
+    "zone": "il_mheg",
+    "x": "7.5",
+    "y": "22.8"
+  },
+  "989": {
+    "zone": "il_mheg",
+    "x": "13.5",
+    "y": "23.0"
+  },
+  "990": {
+    "zone": "il_mheg",
+    "x": "8.1",
+    "y": "27.1"
+  },
+  "991": {
+    "zone": "il_mheg",
+    "x": "19.3",
+    "y": "27.4"
+  },
+  "992": {
+    "zone": "il_mheg",
+    "x": "23.1",
+    "y": "28.7"
+  },
+  "993": {
+    "zone": "il_mheg",
+    "x": "5.7",
+    "y": "29.6"
+  },
+  "994": {
+    "zone": "il_mheg",
+    "x": "9.7",
+    "y": "30.6"
+  },
+  "995": {
+    "zone": "il_mheg",
+    "x": "24.2",
+    "y": "32.7"
+  },
+  "996": {
+    "zone": "il_mheg",
+    "x": "13.9",
+    "y": "34.2"
+  },
+  "997": {
+    "zone": "il_mheg",
+    "x": "19.9",
+    "y": "34.9"
+  },
+  "998": {
+    "zone": "il_mheg",
+    "x": "23.5",
+    "y": "35.6"
+  },
+  "999": {
+    "zone": "il_mheg",
+    "x": "25.0",
+    "y": "37.3"
+  },
+  "1001": {
+    "zone": "the_raktika_greatwood",
+    "x": "19.4",
+    "y": "27.4"
+  },
+  "1002": {
+    "zone": "the_raktika_greatwood",
+    "x": "4.8",
+    "y": "36.6"
+  },
+  "1003": {
+    "zone": "the_raktika_greatwood",
+    "x": "22.4",
+    "y": "10.7"
+  },
+  "1004": {
+    "zone": "the_raktika_greatwood",
+    "x": "29.8",
+    "y": "13.0"
+  },
+  "1005": {
+    "zone": "the_raktika_greatwood",
+    "x": "21.8",
+    "y": "13.5"
+  },
+  "1006": {
+    "zone": "the_raktika_greatwood",
+    "x": "26.2",
+    "y": "15.0"
+  },
+  "1007": {
+    "zone": "the_raktika_greatwood",
+    "x": "9.5",
+    "y": "18.5"
+  },
+  "1008": {
+    "zone": "the_raktika_greatwood",
+    "x": "14.4",
+    "y": "22.2"
+  },
+  "1009": {
+    "zone": "the_raktika_greatwood",
+    "x": "18.9",
+    "y": "22.3"
+  },
+  "1010": {
+    "zone": "the_raktika_greatwood",
+    "x": "33.4",
+    "y": "22.8"
+  },
+  "1011": {
+    "zone": "the_raktika_greatwood",
+    "x": "7.4",
+    "y": "22.8"
+  },
+  "1012": {
+    "zone": "the_raktika_greatwood",
+    "x": "9.7",
+    "y": "24.1"
+  },
+  "1013": {
+    "zone": "the_raktika_greatwood",
+    "x": "26.1",
+    "y": "24.1"
+  },
+  "1014": {
+    "zone": "the_raktika_greatwood",
+    "x": "17.0",
+    "y": "24.3"
+  },
+  "1015": {
+    "zone": "the_raktika_greatwood",
+    "x": "29.4",
+    "y": "25.8"
+  },
+  "1016": {
+    "zone": "the_raktika_greatwood",
+    "x": "15.0",
+    "y": "30.2"
+  },
+  "1017": {
+    "zone": "the_raktika_greatwood",
+    "x": "25.0",
+    "y": "30.4"
+  },
+  "1018": {
+    "zone": "the_raktika_greatwood",
+    "x": "8.4",
+    "y": "34.5"
+  },
+  "1019": {
+    "zone": "the_raktika_greatwood",
+    "x": "17.7",
+    "y": "34.9"
+  },
+  "1020": {
+    "zone": "the_raktika_greatwood",
+    "x": "12.2",
+    "y": "35.8"
+  },
+  "1021": {
+    "zone": "the_raktika_greatwood",
+    "x": "14.5",
+    "y": "36.6"
+  },
+  "1022": {
+    "zone": "the_raktika_greatwood",
+    "x": "24.4",
+    "y": "37.2"
+  },
+  "1023": {
+    "zone": "the_tempest",
+    "x": "26.8",
+    "y": "3.8"
+  },
+  "1024": {
+    "zone": "the_tempest",
+    "x": "32.8",
+    "y": "17.5"
+  },
+  "1025": {
+    "zone": "the_tempest",
+    "x": "18.7",
+    "y": "25.8"
+  },
+  "1026": {
+    "zone": "the_tempest",
+    "x": "31.1",
+    "y": "4.0"
+  },
+  "1027": {
+    "zone": "the_tempest",
+    "x": "11.2",
+    "y": "4.8"
+  },
+  "1028": {
+    "zone": "the_tempest",
+    "x": "8.4",
+    "y": "7.2"
+  },
+  "1029": {
+    "zone": "the_tempest",
+    "x": "21.3",
+    "y": "7.3"
+  },
+  "1030": {
+    "zone": "the_tempest",
+    "x": "28.8",
+    "y": "8.4"
+  },
+  "1031": {
+    "zone": "the_tempest",
+    "x": "8.9",
+    "y": "8.8"
+  },
+  "1032": {
+    "zone": "the_tempest",
+    "x": "25.8",
+    "y": "9.6"
+  },
+  "1033": {
+    "zone": "the_tempest",
+    "x": "15.6",
+    "y": "10.6"
+  },
+  "1034": {
+    "zone": "the_tempest",
+    "x": "30.9",
+    "y": "11.1"
+  },
+  "1035": {
+    "zone": "the_tempest",
+    "x": "36.7",
+    "y": "11.5"
+  },
+  "1036": {
+    "zone": "the_tempest",
+    "x": "25.2",
+    "y": "12.6"
+  },
+  "1037": {
+    "zone": "the_tempest",
+    "x": "18.0",
+    "y": "13.4"
+  },
+  "1038": {
+    "zone": "the_tempest",
+    "x": "37.7",
+    "y": "14.0"
+  },
+  "1039": {
+    "zone": "the_tempest",
+    "x": "37.6",
+    "y": "16.4"
+  },
+  "1040": {
+    "zone": "the_tempest",
+    "x": "13.5",
+    "y": "17.3"
+  },
+  "1041": {
+    "zone": "the_tempest",
+    "x": "36.1",
+    "y": "19.8"
+  },
+  "1042": {
+    "zone": "the_tempest",
+    "x": "15.6",
+    "y": "19.9"
+  },
+  "1043": {
+    "zone": "the_tempest",
+    "x": "33.9",
+    "y": "21.7"
+  },
+  "1044": {
+    "zone": "the_tempest",
+    "x": "12.9",
+    "y": "22.2"
+  },
+  "1045": {
+    "zone": "the_tempest",
+    "x": "29.1",
+    "y": "23.0"
+  },
+  "1046": {
+    "zone": "the_tempest",
+    "x": "26.8",
+    "y": "24.7"
+  },
+  "1047": {
+    "zone": "the_tempest",
+    "x": "24.7",
+    "y": "25.0"
+  },
+  "1048": {
+    "zone": "the_tempest",
+    "x": "27.1",
+    "y": "26.4"
+  },
+  "1049": {
+    "zone": "the_tempest",
+    "x": "33.6",
+    "y": "29.9"
+  },
+  "1050": {
+    "zone": "labyrinthos",
+    "x": "20.9",
+    "y": "5.0"
+  },
+  "1051": {
+    "zone": "labyrinthos",
+    "x": "30.3",
+    "y": "11.9"
+  },
+  "1052": {
+    "zone": "labyrinthos",
+    "x": "21.6",
+    "y": "20.5"
+  },
+  "1053": {
+    "zone": "labyrinthos",
+    "x": "7.0",
+    "y": "27.5"
+  },
+  "1054": {
+    "zone": "labyrinthos",
+    "x": "25.1",
+    "y": "8.5"
+  },
+  "1055": {
+    "zone": "labyrinthos",
+    "x": "29.9",
+    "y": "8.2"
+  },
+  "1056": {
+    "zone": "labyrinthos",
+    "x": "17.0",
+    "y": "9.6"
+  },
+  "1057": {
+    "zone": "labyrinthos",
+    "x": "34.2",
+    "y": "13.5"
+  },
+  "1058": {
+    "zone": "labyrinthos",
+    "x": "24.9",
+    "y": "16.0"
+  },
+  "1059": {
+    "zone": "labyrinthos",
+    "x": "16.8",
+    "y": "16.8"
+  },
+  "1060": {
+    "zone": "labyrinthos",
+    "x": "35.0",
+    "y": "17.9"
+  },
+  "1061": {
+    "zone": "labyrinthos",
+    "x": "10.7",
+    "y": "19.3"
+  },
+  "1062": {
+    "zone": "labyrinthos",
+    "x": "9.3",
+    "y": "22.1"
+  },
+  "1063": {
+    "zone": "labyrinthos",
+    "x": "25.4",
+    "y": "25.0"
+  },
+  "1064": {
+    "zone": "labyrinthos",
+    "x": "32.3",
+    "y": "25.9"
+  },
+  "1065": {
+    "zone": "labyrinthos",
+    "x": "26.3",
+    "y": "32.8"
+  },
+  "1066": {
+    "zone": "labyrinthos",
+    "x": "5.9",
+    "y": "33.6"
+  },
+  "1067": {
+    "zone": "labyrinthos",
+    "x": "12.1",
+    "y": "35.3"
+  },
+  "1068": {
+    "zone": "labyrinthos",
+    "x": "19.6",
+    "y": "38.6"
+  },
+  "1069": {
+    "zone": "thavnair",
+    "x": "32.9",
+    "y": "7.9"
+  },
+  "1070": {
+    "zone": "thavnair",
+    "x": "29.5",
+    "y": "16.6"
+  },
+  "1071": {
+    "zone": "thavnair",
+    "x": "10.9",
+    "y": "22.4"
+  },
+  "1072": {
+    "zone": "thavnair",
+    "x": "25.4",
+    "y": "34.3"
+  },
+  "1073": {
+    "zone": "thavnair",
+    "x": "22.9",
+    "y": "10.4"
+  },
+  "1074": {
+    "zone": "thavnair",
+    "x": "18.5",
+    "y": "11.5"
+  },
+  "1075": {
+    "zone": "thavnair",
+    "x": "14.5",
+    "y": "12.2"
+  },
+  "1076": {
+    "zone": "thavnair",
+    "x": "29.5",
+    "y": "13.7"
+  },
+  "1077": {
+    "zone": "thavnair",
+    "x": "12.1",
+    "y": "16.3"
+  },
+  "1078": {
+    "zone": "thavnair",
+    "x": "17.9",
+    "y": "16.4"
+  },
+  "1079": {
+    "zone": "thavnair",
+    "x": "24.3",
+    "y": "16.8"
+  },
+  "1080": {
+    "zone": "thavnair",
+    "x": "32.6",
+    "y": "20.1"
+  },
+  "1081": {
+    "zone": "thavnair",
+    "x": "26.8",
+    "y": "20.9"
+  },
+  "1082": {
+    "zone": "thavnair",
+    "x": "18.4",
+    "y": "23.6"
+  },
+  "1083": {
+    "zone": "thavnair",
+    "x": "33.2",
+    "y": "25.0"
+  },
+  "1084": {
+    "zone": "thavnair",
+    "x": "27.7",
+    "y": "25.5"
+  },
+  "1085": {
+    "zone": "thavnair",
+    "x": "16.5",
+    "y": "29.4"
+  },
+  "1086": {
+    "zone": "thavnair",
+    "x": "20.5",
+    "y": "31.3"
+  },
+  "1087": {
+    "zone": "thavnair",
+    "x": "9.3",
+    "y": "37.7"
+  },
+  "1088": {
+    "zone": "garlemald",
+    "x": "32.0",
+    "y": "18.0"
+  },
+  "1089": {
+    "zone": "garlemald",
+    "x": "13.4",
+    "y": "31.3"
+  },
+  "1090": {
+    "zone": "garlemald",
+    "x": "11.3",
+    "y": "34.1"
+  },
+  "1091": {
+    "zone": "garlemald",
+    "x": "32.1",
+    "y": "9.0"
+  },
+  "1092": {
+    "zone": "garlemald",
+    "x": "17.8",
+    "y": "10.0"
+  },
+  "1093": {
+    "zone": "garlemald",
+    "x": "9.9",
+    "y": "11.6"
+  },
+  "1094": {
+    "zone": "garlemald",
+    "x": "12.1",
+    "y": "12.9"
+  },
+  "1095": {
+    "zone": "garlemald",
+    "x": "11.8",
+    "y": "17.2"
+  },
+  "1096": {
+    "zone": "garlemald",
+    "x": "15.9",
+    "y": "19.7"
+  },
+  "1097": {
+    "zone": "garlemald",
+    "x": "29.1",
+    "y": "20.9"
+  },
+  "1098": {
+    "zone": "garlemald",
+    "x": "33.1",
+    "y": "21.9"
+  },
+  "1099": {
+    "zone": "garlemald",
+    "x": "20.3",
+    "y": "23.7"
+  },
+  "1100": {
+    "zone": "garlemald",
+    "x": "23.4",
+    "y": "25.8"
+  },
+  "1101": {
+    "zone": "garlemald",
+    "x": "33.4",
+    "y": "28.7"
+  },
+  "1102": {
+    "zone": "garlemald",
+    "x": "32.5",
+    "y": "32.6"
+  },
+  "1103": {
+    "zone": "garlemald",
+    "x": "22.5",
+    "y": "32.6"
+  },
+  "1104": {
+    "zone": "garlemald",
+    "x": "27.6",
+    "y": "34.0"
+  },
+  "1105": {
+    "zone": "mare_lamentorum",
+    "x": "21.5",
+    "y": "11.6"
+  },
+  "1106": {
+    "zone": "mare_lamentorum",
+    "x": "9.8",
+    "y": "34.8"
+  },
+  "1107": {
+    "zone": "mare_lamentorum",
+    "x": "8.2",
+    "y": "36.1"
+  },
+  "1108": {
+    "zone": "mare_lamentorum",
+    "x": "11.9",
+    "y": "20.6"
+  },
+  "1109": {
+    "zone": "mare_lamentorum",
+    "x": "18.6",
+    "y": "21.7"
+  },
+  "1110": {
+    "zone": "mare_lamentorum",
+    "x": "33.0",
+    "y": "23.4"
+  },
+  "1111": {
+    "zone": "mare_lamentorum",
+    "x": "24.3",
+    "y": "23.5"
+  },
+  "1112": {
+    "zone": "mare_lamentorum",
+    "x": "10.4",
+    "y": "24.1"
+  },
+  "1113": {
+    "zone": "mare_lamentorum",
+    "x": "17.3",
+    "y": "24.8"
+  },
+  "1114": {
+    "zone": "mare_lamentorum",
+    "x": "28.2",
+    "y": "26.8"
+  },
+  "1115": {
+    "zone": "mare_lamentorum",
+    "x": "36.5",
+    "y": "27.1"
+  },
+  "1116": {
+    "zone": "mare_lamentorum",
+    "x": "16.5",
+    "y": "28.8"
+  },
+  "1117": {
+    "zone": "mare_lamentorum",
+    "x": "30.0",
+    "y": "30.0"
+  },
+  "1118": {
+    "zone": "mare_lamentorum",
+    "x": "18.6",
+    "y": "30.2"
+  },
+  "1119": {
+    "zone": "mare_lamentorum",
+    "x": "24.2",
+    "y": "33.5"
+  },
+  "1120": {
+    "zone": "mare_lamentorum",
+    "x": "20.9",
+    "y": "34.7"
+  },
+  "1121": {
+    "zone": "mare_lamentorum",
+    "x": "29.2",
+    "y": "35.4"
+  },
+  "1122": {
+    "zone": "mare_lamentorum",
+    "x": "11.7",
+    "y": "35.9"
+  },
+  "1123": {
+    "zone": "ultima_thule",
+    "x": "22.8",
+    "y": "8.6"
+  },
+  "1124": {
+    "zone": "ultima_thule",
+    "x": "10.6",
+    "y": "27.1"
+  },
+  "1125": {
+    "zone": "ultima_thule",
+    "x": "31.3",
+    "y": "28.3"
+  },
+  "1126": {
+    "zone": "ultima_thule",
+    "x": "19.3",
+    "y": "9.7"
+  },
+  "1127": {
+    "zone": "ultima_thule",
+    "x": "32.2",
+    "y": "10.0"
+  },
+  "1128": {
+    "zone": "ultima_thule",
+    "x": "13.3",
+    "y": "10.4"
+  },
+  "1129": {
+    "zone": "ultima_thule",
+    "x": "28.0",
+    "y": "12.3"
+  },
+  "1130": {
+    "zone": "ultima_thule",
+    "x": "16.1",
+    "y": "16.8"
+  },
+  "1131": {
+    "zone": "ultima_thule",
+    "x": "8.3",
+    "y": "20.3"
+  },
+  "1132": {
+    "zone": "ultima_thule",
+    "x": "34.5",
+    "y": "21.5"
+  },
+  "1133": {
+    "zone": "ultima_thule",
+    "x": "12.0",
+    "y": "22.0"
+  },
+  "1134": {
+    "zone": "ultima_thule",
+    "x": "16.4",
+    "y": "26.0"
+  },
+  "1135": {
+    "zone": "ultima_thule",
+    "x": "14.5",
+    "y": "29.6"
+  },
+  "1136": {
+    "zone": "ultima_thule",
+    "x": "17.6",
+    "y": "30.3"
+  },
+  "1137": {
+    "zone": "ultima_thule",
+    "x": "10.7",
+    "y": "31.6"
+  },
+  "1138": {
+    "zone": "ultima_thule",
+    "x": "23.4",
+    "y": "33.1"
+  },
+  "1139": {
+    "zone": "ultima_thule",
+    "x": "21.2",
+    "y": "34.2"
+  },
+  "1140": {
+    "zone": "ultima_thule",
+    "x": "15.0",
+    "y": "36.1"
+  },
+  "1141": {
+    "zone": "elpis",
+    "x": "10.7",
+    "y": "17.2"
+  },
+  "1142": {
+    "zone": "elpis",
+    "x": "24.5",
+    "y": "24.2"
+  },
+  "1143": {
+    "zone": "elpis",
+    "x": "8.6",
+    "y": "32.3"
+  },
+  "1144": {
+    "zone": "elpis",
+    "x": "27.1",
+    "y": "38.2"
+  },
+  "1145": {
+    "zone": "elpis",
+    "x": "21.7",
+    "y": "6.2"
+  },
+  "1146": {
+    "zone": "elpis",
+    "x": "29.0",
+    "y": "7.3"
+  },
+  "1147": {
+    "zone": "elpis",
+    "x": "16.8",
+    "y": "7.0"
+  },
+  "1148": {
+    "zone": "elpis",
+    "x": "12.6",
+    "y": "9.9"
+  },
+  "1149": {
+    "zone": "elpis",
+    "x": "33.9",
+    "y": "10.7"
+  },
+  "1150": {
+    "zone": "elpis",
+    "x": "37.7",
+    "y": "13.4"
+  },
+  "1151": {
+    "zone": "elpis",
+    "x": "21.3",
+    "y": "13.3"
+  },
+  "1152": {
+    "zone": "elpis",
+    "x": "34.2",
+    "y": "14.2"
+  },
+  "1153": {
+    "zone": "elpis",
+    "x": "32.7",
+    "y": "18.5"
+  },
+  "1154": {
+    "zone": "elpis",
+    "x": "22.7",
+    "y": "19.5"
+  },
+  "1155": {
+    "zone": "elpis",
+    "x": "18.6",
+    "y": "24.5"
+  },
+  "1156": {
+    "zone": "elpis",
+    "x": "29.7",
+    "y": "27.4"
+  },
+  "1157": {
+    "zone": "elpis",
+    "x": "6.9",
+    "y": "29.0"
+  },
+  "1158": {
+    "zone": "elpis",
+    "x": "18.0",
+    "y": "30.2"
+  },
+  "1159": {
+    "zone": "elpis",
+    "x": "12.9",
+    "y": "32.2"
+  },
+  "1160": {
+    "zone": "elpis",
+    "x": "7.9",
+    "y": "35.8"
+  },
+  "1161": {
+    "zone": "urqopacha",
+    "x": "34.6",
+    "y": "12.4"
+  },
+  "1162": {
+    "zone": "urqopacha",
+    "x": "28.0",
+    "y": "13.1"
+  },
+  "1163": {
+    "zone": "urqopacha",
+    "x": "35.9",
+    "y": "34.1"
+  },
+  "1164": {
+    "zone": "urqopacha",
+    "x": "30.8",
+    "y": "34.3"
+  },
+  "1165": {
+    "zone": "urqopacha",
+    "x": "11.4",
+    "y": "9.1"
+  },
+  "1166": {
+    "zone": "urqopacha",
+    "x": "28.7",
+    "y": "9.3"
+  },
+  "1167": {
+    "zone": "urqopacha",
+    "x": "18.8",
+    "y": "14.0"
+  },
+  "1168": {
+    "zone": "urqopacha",
+    "x": "21.6",
+    "y": "16.8"
+  },
+  "1169": {
+    "zone": "urqopacha",
+    "x": "33.9",
+    "y": "19.0"
+  },
+  "1170": {
+    "zone": "urqopacha",
+    "x": "21.6",
+    "y": "20.4"
+  },
+  "1171": {
+    "zone": "urqopacha",
+    "x": "28.1",
+    "y": "22.4"
+  },
+  "1172": {
+    "zone": "urqopacha",
+    "x": "15.7",
+    "y": "24.1"
+  },
+  "1173": {
+    "zone": "urqopacha",
+    "x": "7.4",
+    "y": "25.5"
+  },
+  "1174": {
+    "zone": "urqopacha",
+    "x": "25.7",
+    "y": "13.9"
+  },
+  "1175": {
+    "zone": "urqopacha",
+    "x": "18.3",
+    "y": "17.9"
+  },
+  "1176": {
+    "zone": "urqopacha",
+    "x": "34.6",
+    "y": "28.2"
+  },
+  "1177": {
+    "zone": "urqopacha",
+    "x": "15.6",
+    "y": "28.5"
+  },
+  "1178": {
+    "zone": "urqopacha",
+    "x": "26.0",
+    "y": "27.9"
+  },
+  "1179": {
+    "zone": "kozamauka",
+    "x": "15.7",
+    "y": "4.5"
+  },
+  "1180": {
+    "zone": "kozamauka",
+    "x": "18.1",
+    "y": "11.9"
+  },
+  "1181": {
+    "zone": "kozamauka",
+    "x": "32.2",
+    "y": "25.6"
+  },
+  "1182": {
+    "zone": "kozamauka",
+    "x": "11.9",
+    "y": "27.8"
+  },
+  "1183": {
+    "zone": "kozamauka",
+    "x": "3.5",
+    "y": "30.8"
+  },
+  "1184": {
+    "zone": "kozamauka",
+    "x": "9.2",
+    "y": "7.9"
+  },
+  "1185": {
+    "zone": "kozamauka",
+    "x": "6.6",
+    "y": "11.9"
+  },
+  "1186": {
+    "zone": "kozamauka",
+    "x": "36.8",
+    "y": "20.4"
+  },
+  "1187": {
+    "zone": "kozamauka",
+    "x": "16.4",
+    "y": "17.2"
+  },
+  "1188": {
+    "zone": "kozamauka",
+    "x": "15.7",
+    "y": "23.4"
+  },
+  "1189": {
+    "zone": "kozamauka",
+    "x": "20.3",
+    "y": "28.4"
+  },
+  "1190": {
+    "zone": "kozamauka",
+    "x": "5.2",
+    "y": "28.7"
+  },
+  "1191": {
+    "zone": "kozamauka",
+    "x": "34.3",
+    "y": "36.2"
+  },
+  "1192": {
+    "zone": "kozamauka",
+    "x": "24.0",
+    "y": "36.6"
+  },
+  "1193": {
+    "zone": "kozamauka",
+    "x": "16.7",
+    "y": "7.5"
+  },
+  "1194": {
+    "zone": "kozamauka",
+    "x": "33.1",
+    "y": "8.2"
+  },
+  "1195": {
+    "zone": "kozamauka",
+    "x": "29.6",
+    "y": "24.6"
+  },
+  "1196": {
+    "zone": "kozamauka",
+    "x": "15.8",
+    "y": "32.7"
+  },
+  "1197": {
+    "zone": "kozamauka",
+    "x": "13.8",
+    "y": "14.8"
+  },
+  "1198": {
+    "zone": "yak_tel",
+    "x": "35.8",
+    "y": "32.1"
+  },
+  "1199": {
+    "zone": "yak_tel",
+    "x": "13.5",
+    "y": "12.9"
+  },
+  "1200": {
+    "zone": "yak_tel",
+    "x": "35.8",
+    "y": "32.1"
+  },
+  "1201": {
+    "zone": "yak_tel",
+    "x": "26.4",
+    "y": "9.6"
+  },
+  "1202": {
+    "zone": "yak_tel",
+    "x": "23.4",
+    "y": "14.2"
+  },
+  "1203": {
+    "zone": "yak_tel",
+    "x": "33.2",
+    "y": "16.2"
+  },
+  "1204": {
+    "zone": "yak_tel",
+    "x": "8.5",
+    "y": "19.4"
+  },
+  "1205": {
+    "zone": "yak_tel",
+    "x": "6.3",
+    "y": "26.4"
+  },
+  "1206": {
+    "zone": "yak_tel",
+    "x": "13.5",
+    "y": "25.7"
+  },
+  "1207": {
+    "zone": "yak_tel",
+    "x": "21.8",
+    "y": "28.4"
+  },
+  "1208": {
+    "zone": "yak_tel",
+    "x": "24.7",
+    "y": "33.1"
+  },
+  "1209": {
+    "zone": "yak_tel",
+    "x": "21.4",
+    "y": "36.4"
+  },
+  "1210": {
+    "zone": "yak_tel",
+    "x": "17.1",
+    "y": "14.0"
+  },
+  "1211": {
+    "zone": "yak_tel",
+    "x": "35.4",
+    "y": "22.4"
+  },
+  "1212": {
+    "zone": "yak_tel",
+    "x": "27.9",
+    "y": "24.7"
+  },
+  "1213": {
+    "zone": "yak_tel",
+    "x": "12.7",
+    "y": "35.7"
+  },
+  "1214": {
+    "zone": "yak_tel",
+    "x": "29.7",
+    "y": "19.0"
+  },
+  "1215": {
+    "zone": "shaaloani",
+    "x": "8.5",
+    "y": "7.5"
+  },
+  "1216": {
+    "zone": "shaaloani",
+    "x": "27.6",
+    "y": "10.3"
+  },
+  "1217": {
+    "zone": "shaaloani",
+    "x": "15.6",
+    "y": "19.3"
+  },
+  "1218": {
+    "zone": "shaaloani",
+    "x": "29.0",
+    "y": "31.0"
+  },
+  "1219": {
+    "zone": "shaaloani",
+    "x": "27.0",
+    "y": "37.4"
+  },
+  "1220": {
+    "zone": "shaaloani",
+    "x": "34.3",
+    "y": "6.5"
+  },
+  "1221": {
+    "zone": "shaaloani",
+    "x": "16.1",
+    "y": "8.3"
+  },
+  "1222": {
+    "zone": "shaaloani",
+    "x": "9.0",
+    "y": "16.6"
+  },
+  "1223": {
+    "zone": "shaaloani",
+    "x": "23.1",
+    "y": "18.9"
+  },
+  "1224": {
+    "zone": "shaaloani",
+    "x": "25.2",
+    "y": "23.3"
+  },
+  "1225": {
+    "zone": "shaaloani",
+    "x": "31.4",
+    "y": "23.3"
+  },
+  "1226": {
+    "zone": "shaaloani",
+    "x": "13.3",
+    "y": "27.3"
+  },
+  "1227": {
+    "zone": "shaaloani",
+    "x": "22.1",
+    "y": "28.1"
+  },
+  "1228": {
+    "zone": "shaaloani",
+    "x": "21.8",
+    "y": "33.4"
+  },
+  "1229": {
+    "zone": "shaaloani",
+    "x": "22.6",
+    "y": "5.1"
+  },
+  "1230": {
+    "zone": "shaaloani",
+    "x": "11.5",
+    "y": "8.4"
+  },
+  "1231": {
+    "zone": "shaaloani",
+    "x": "23.3",
+    "y": "13.3"
+  },
+  "1232": {
+    "zone": "shaaloani",
+    "x": "14.9",
+    "y": "30.9"
+  },
+  "1233": {
+    "zone": "shaaloani",
+    "x": "34.3",
+    "y": "31.6"
+  },
+  "1234": {
+    "zone": "shaaloani",
+    "x": "13.3",
+    "y": "13.3"
+  },
+  "1235": {
+    "zone": "heritage_found",
+    "x": "15.6",
+    "y": "2.7"
+  },
+  "1236": {
+    "zone": "heritage_found",
+    "x": "17.0",
+    "y": "9.8"
+  },
+  "1237": {
+    "zone": "heritage_found",
+    "x": "17.0",
+    "y": "23.9"
+  },
+  "1238": {
+    "zone": "heritage_found",
+    "x": "31.7",
+    "y": "25.5"
+  },
+  "1239": {
+    "zone": "heritage_found",
+    "x": "35.8",
+    "y": "38.4"
+  },
+  "1240": {
+    "zone": "heritage_found",
+    "x": "36.9",
+    "y": "12.7"
+  },
+  "1241": {
+    "zone": "heritage_found",
+    "x": "27.2",
+    "y": "13.8"
+  },
+  "1242": {
+    "zone": "heritage_found",
+    "x": "29.6",
+    "y": "19.5"
+  },
+  "1243": {
+    "zone": "heritage_found",
+    "x": "24.2",
+    "y": "19.7"
+  },
+  "1244": {
+    "zone": "heritage_found",
+    "x": "12.7",
+    "y": "20.7"
+  },
+  "1245": {
+    "zone": "heritage_found",
+    "x": "14.6",
+    "y": "26.0"
+  },
+  "1246": {
+    "zone": "heritage_found",
+    "x": "29.6",
+    "y": "29.9"
+  },
+  "1247": {
+    "zone": "heritage_found",
+    "x": "27.5",
+    "y": "33.7"
+  },
+  "1248": {
+    "zone": "heritage_found",
+    "x": "8.2",
+    "y": "33.4"
+  },
+  "1249": {
+    "zone": "heritage_found",
+    "x": "30.1",
+    "y": "9.7"
+  },
+  "1250": {
+    "zone": "heritage_found",
+    "x": "14.1",
+    "y": "17.8"
+  },
+  "1251": {
+    "zone": "heritage_found",
+    "x": "32.3",
+    "y": "22.7"
+  },
+  "1252": {
+    "zone": "heritage_found",
+    "x": "15.0",
+    "y": "34.7"
+  },
+  "1253": {
+    "zone": "heritage_found",
+    "x": "17.5",
+    "y": "20.4"
+  },
+  "1254": {
+    "zone": "living_memory",
+    "x": "16.3",
+    "y": "13.7"
+  },
+  "1255": {
+    "zone": "living_memory",
+    "x": "34.7",
+    "y": "16.0"
+  },
+  "1256": {
+    "zone": "living_memory",
+    "x": "21.7",
+    "y": "37.5"
+  },
+  "1257": {
+    "zone": "living_memory",
+    "x": "21.5",
+    "y": "40.2"
+  },
+  "1258": {
+    "zone": "living_memory",
+    "x": "5.2",
+    "y": "12.8"
+  },
+  "1259": {
+    "zone": "living_memory",
+    "x": "37.2",
+    "y": "18.7"
+  },
+  "1260": {
+    "zone": "living_memory",
+    "x": "19.0",
+    "y": "20.2"
+  },
+  "1261": {
+    "zone": "living_memory",
+    "x": "32.9",
+    "y": "20.9"
+  },
+  "1262": {
+    "zone": "living_memory",
+    "x": "12.9",
+    "y": "27.7"
+  },
+  "1263": {
+    "zone": "living_memory",
+    "x": "4.3",
+    "y": "28.9"
+  },
+  "1264": {
+    "zone": "living_memory",
+    "x": "38.9",
+    "y": "30.1"
+  },
+  "1265": {
+    "zone": "living_memory",
+    "x": "26.9",
+    "y": "31.3"
+  },
+  "1266": {
+    "zone": "living_memory",
+    "x": "12.5",
+    "y": "37.8"
+  },
+  "1267": {
+    "zone": "living_memory",
+    "x": "37.3",
+    "y": "33.4"
+  },
+  "1268": {
+    "zone": "living_memory",
+    "x": "27.3",
+    "y": "7.1"
+  },
+  "1269": {
+    "zone": "living_memory",
+    "x": "11.5",
+    "y": "18.1"
+  },
+  "1270": {
+    "zone": "living_memory",
+    "x": "19.7",
+    "y": "30.7"
+  },
+  "1271": {
+    "zone": "living_memory",
+    "x": "28.5",
+    "y": "36.5"
+  },
+  "1272": {
+    "zone": "living_memory",
+    "x": "34.4",
+    "y": "26.3"
+  },
+  "1273": {
+    "zone": "kozamauka",
+    "x": "37.2",
+    "y": "16.8"
+  },
+  "1274": {
+    "zone": "garlemald",
+    "x": "26.8",
+    "y": "7.9"
+  },
+  "1275": {
+    "zone": "urqopacha",
+    "x": "20.6",
+    "y": "23.6"
+  },
+  "1276": {
+    "zone": "ultima_thule",
+    "x": "15.4",
+    "y": "32.5"
+  },
+  "1277": {
+    "zone": "labyrinthos",
+    "x": "21.7",
+    "y": "8.5"
+  },
+  "1278": {
+    "zone": "heritage_found",
+    "x": "13.7",
+    "y": "37.8"
+  },
+  "1279": {
+    "zone": "kozamauka",
+    "x": "29.7",
+    "y": "15.7"
+  },
+  "1280": {
+    "zone": "thavnair",
+    "x": "6.7",
+    "y": "12.9"
+  },
+  "1281": {
+    "zone": "yak_tel",
+    "x": "13.7",
+    "y": "5.4"
+  },
+  "1282": {
+    "zone": "shaaloani",
+    "x": "36.1",
+    "y": "19.1"
+  },
+  "1283": {
+    "zone": "living_memory",
+    "x": "4.3",
+    "y": "33.1"
+  }
+}
